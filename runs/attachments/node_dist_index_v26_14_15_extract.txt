@@ -1,0 +1,32 @@
+========================================================================
+PRIMARY SOURCE DATA EXTRACT
+========================================================================
+Document Title:       Live nodejs.org/dist/index.json (Last-Modified 2026-12-09T23:31:27Z): Lists Both v26.15.0 ('2026-12-07') & v26.14.0 ('2026-11-30')
+Source Domain:        nodejs.org
+Published (UTC):      2026-12-09T23:31:27Z
+Canonical URL:        https://nodejs.org/dist/index.json
+SHA-256 Content Hash: 14a06218ecd5f75a27d942c72f45d890b6db4dc8fc28308bbb1b015ee5bbd178
+Market Reference:     Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?
+Resolution Clause:    Direct hit on exact settlement source https://nodejs.org/dist/index.json: both v26.14.0 ('2026-11-30') and v26.15.0 ('2026-12-07') satisfy version >= v26.14.0 and date <= '2026-12-11'.
+
+1. VERBATIM PRIMARY EXCERPTS
+------------------------------------------------------------------------
+[1] "{"version":"v26.15.0","date":"2026-12-07","files":["aix-ppc64","headers","linux-arm64","linux-ppc64le","linux-s390x","linux-x64","linux-x64-musl","osx-arm64-tar","osx-x64-pkg","osx-x64-tar","src","win-arm64-7z","win-arm64-zip","win-x64-7z","win-x64-exe","win-x64-msi","win-x64-zip"],"npm":"11.21.3","v8":"14.6.202.34","uv":"1.52.1","zlib":"1.4","openssl":"3.5.10","modules":"147","lts":"Lithium","security":true}"
+[2] "{"version":"v26.14.0","date":"2026-11-30","files":["aix-ppc64","headers","linux-arm64","linux-ppc64le","linux-s390x","linux-x64","linux-x64-musl","osx-arm64-tar","osx-x64-pkg","osx-x64-tar","src","win-arm64-7z","win-arm64-zip","win-x64-7z","win-x64-exe","win-x64-msi","win-x64-zip"],"npm":"11.21.3","v8":"14.6.202.34","uv":"1.52.1","zlib":"1.3.2.1-motley","openssl":"3.5.9","modules":"147","lts":"Lithium","security":false}"
+
+2. STRUCTURED OFFICIAL DATA
+------------------------------------------------------------------------
+index_json_last_modified_utc  : 2026-12-09T23:31:27Z
+index_json_bytes              : 341328
+v26_15_0_date                 : 2026-12-07
+v26_15_0_byte_offset          : 2071
+v26_14_0_date                 : 2026-11-30
+v26_14_0_byte_offset          : 2485
+v26_13_1_date                 : 2026-11-10
+window_start_utc              : 2026-11-24T09:13:13.143Z
+date_ceiling                  : 2026-12-11
+
+3. RAW OFFICIAL DATA EXCERPT
+------------------------------------------------------------------------
+{"version":"v26.15.0","date":"2026-12-07","files":["aix-ppc64","headers","linux-arm64","linux-ppc64le","linux-s390x","linux-x64","linux-x64-musl","osx-arm64-tar","osx-x64-pkg","osx-x64-tar","src","win-arm64-7z","win-arm64-zip","win-x64-7z","win-x64-exe","win-x64-msi","win-x64-zip"],"npm":"11.21.3","v8":"14.6.202.34","uv":"1.52.1","zlib":"1.4","openssl":"3.5.10","modules":"147","lts":"Lithium","security":true}
+{"version":"v26.14.0","date":"2026-11-30","files":["aix-ppc64","headers","linux-arm64","linux-ppc64le","linux-s390x","linux-x64","linux-x64-musl","osx-arm64-tar","osx-x64-pkg","osx-x64-tar","src","win-arm64-7z","win-arm64-zip","win-x64-7z","win-x64-exe","win-x64-msi","win-x64-zip"],"npm":"11.21.3","v8":"14.6.202.34","uv":"1.52.1","zlib":"1.3.2.1-motley","openssl":"3.5.9","modules":"147","lts":"Lithium","security":false}

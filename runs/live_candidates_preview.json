@@ -1,0 +1,727 @@
+{
+  "schema_version": "2.1",
+  "mode": "live_read_only",
+  "source_url": "https://competition.delphi.fyi/markets.json",
+  "scanned_at_utc": "2026-12-10T11:33:37Z",
+  "competition_deadline_utc": "2026-12-11T17:00:00Z",
+  "unauthorized_submissions_made": 0,
+  "feed_summary": {
+    "total_markets_in_feed": 107,
+    "status_open_count": 33,
+    "evidence_open_count": 8,
+    "settled_count": 66,
+    "eligible_after_filters": 7,
+    "excluded_open_count": 1,
+    "top_selected_count": 7
+  },
+  "filters_applied": {
+    "evidence_open": true,
+    "settled": false,
+    "min_odds_yes": 0.2,
+    "max_odds_yes": 0.8,
+    "min_hours_until_cutoff": 0.1,
+    "require_positive_judgement_pot": true,
+    "require_verifiable_primary_source": true,
+    "exclude_restricted_or_ambiguous": true
+  },
+  "top_targets": [
+    {
+      "rank": 1,
+      "ev_score": 96.24,
+      "market_address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "delphi_url": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+      "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "category": "official_statistics",
+      "category_label": "Official statistics",
+      "market_tier": "A",
+      "wave": 2,
+      "odds_yes": 0.3405,
+      "odds_no": 0.6595,
+      "judgement_pot_remaining_usdc": 15.96,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 45.96,
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "closes_at": "2026-12-11T11:00:00.000Z",
+      "hours_until_cutoff": 0.44,
+      "hours_until_close": 23.44,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
+        "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
+        "https://www.ibge.gov.br/en/indicators.html"
+      ],
+      "primary_source_domains": [
+        "ibge.gov.br",
+        "agenciadenoticias.ibge.gov.br"
+      ],
+      "non_primary_data_sources": [],
+      "resolution_summary": "Resolution criteria: - \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of...",
+      "score_breakdown": {
+        "pot_score": 0.8568,
+        "pot_density_score": 0.8568,
+        "odds_entropy_score": 0.9253,
+        "primary_verifiability_score": 0.96,
+        "cutoff_urgency_score": 0.9259,
+        "imminent_cutoff_priority": 0.9655,
+        "judge_fetchability_bonus": 0.15,
+        "judge_fetchability_score": 1.0
+      },
+      "recommended_action": "[CRITICAL_UNDER_2H] Mine up to 3 independent primary sources before 2026-12-10T12:00:00.000Z (26m / 0.44h remaining; $15.96 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 26.38,
+      "cutoff_urgency_tier": "critical_under_2h",
+      "pot_density_score": 0.8568,
+      "judge_fetchability_bonus": 0.15,
+      "imminent_cutoff_priority": 0.9655
+    },
+    {
+      "rank": 2,
+      "ev_score": 85.93,
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "delphi_url": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
+      "question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "category": "niche_communities",
+      "category_label": "Niche communities",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.7655,
+      "odds_no": 0.2345,
+      "judgement_pot_remaining_usdc": 13.01,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 43.01,
+      "evidence_cutoff_at": "2026-12-10T14:00:00.000Z",
+      "closes_at": "2026-12-11T13:55:00.000Z",
+      "hours_until_cutoff": 2.44,
+      "hours_until_close": 26.36,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://worldchampionship.fide.com/",
+        "https://www.fide.com/"
+      ],
+      "primary_source_domains": [
+        "worldchampionship.fide.com",
+        "fide.com"
+      ],
+      "non_primary_data_sources": [
+        "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes, no tiebreak needed\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that...",
+      "score_breakdown": {
+        "pot_score": 0.7519,
+        "pot_density_score": 0.7519,
+        "odds_entropy_score": 0.7858,
+        "primary_verifiability_score": 0.8,
+        "cutoff_urgency_score": 0.9446,
+        "imminent_cutoff_priority": 0.9424,
+        "judge_fetchability_bonus": 0.13,
+        "judge_fetchability_score": 0.913
+      },
+      "recommended_action": "[URGENT_UNDER_4H] Mine up to 3 independent primary sources before 2026-12-10T14:00:00.000Z (146m / 2.44h remaining; $13.01 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 146.38,
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "pot_density_score": 0.7519,
+      "judge_fetchability_bonus": 0.13,
+      "imminent_cutoff_priority": 0.9424
+    },
+    {
+      "rank": 3,
+      "ev_score": 83.28,
+      "market_address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "delphi_url": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
+      "question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "category": "votes_government",
+      "category_label": "Votes and government",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.3927,
+      "odds_no": 0.6073,
+      "judgement_pot_remaining_usdc": 10.64,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 40.64,
+      "evidence_cutoff_at": "2026-12-10T14:59:00.000Z",
+      "closes_at": "2026-12-11T14:59:00.000Z",
+      "hours_until_cutoff": 3.42,
+      "hours_until_close": 27.42,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm"
+      ],
+      "primary_source_domains": [
+        "shugiin.go.jp"
+      ],
+      "non_primary_data_sources": [
+        "https://www.japantimes.co.jp"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the House of Representatives passes a resolution to extend the current Diet session beyond December 12, 2026, with the vote occurring strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-...",
+      "score_breakdown": {
+        "pot_score": 0.6678,
+        "pot_density_score": 0.6678,
+        "odds_entropy_score": 0.9665,
+        "primary_verifiability_score": 0.84,
+        "cutoff_urgency_score": 0.9165,
+        "imminent_cutoff_priority": 0.9031,
+        "judge_fetchability_bonus": 0.075,
+        "judge_fetchability_score": 0.6739
+      },
+      "recommended_action": "[URGENT_UNDER_4H] Mine up to 3 independent primary sources before 2026-12-10T14:59:00.000Z (205m / 3.42h remaining; $10.64 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 205.38,
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "pot_density_score": 0.6678,
+      "judge_fetchability_bonus": 0.075,
+      "imminent_cutoff_priority": 0.9031
+    },
+    {
+      "rank": 4,
+      "ev_score": 79.18,
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "delphi_url": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
+      "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "category": "votes_government",
+      "category_label": "Votes and government",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.6724,
+      "odds_no": 0.3276,
+      "judgement_pot_remaining_usdc": 5.08,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 35.08,
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "closes_at": "2026-12-11T12:00:00.000Z",
+      "hours_until_cutoff": 0.44,
+      "hours_until_close": 24.44,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://www.assembly.go.kr/en/main.do"
+      ],
+      "primary_source_domains": [
+        "assembly.go.kr"
+      ],
+      "non_primary_data_sources": [
+        "https://en.yna.co.kr",
+        "https://koreajoongangdaily.joins.com",
+        "https://www.koreaherald.com"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z. - \"...",
+      "score_breakdown": {
+        "pot_score": 0.4704,
+        "pot_density_score": 0.4704,
+        "odds_entropy_score": 0.9125,
+        "primary_verifiability_score": 0.78,
+        "cutoff_urgency_score": 0.9259,
+        "imminent_cutoff_priority": 0.9655,
+        "judge_fetchability_bonus": 0.1,
+        "judge_fetchability_score": 0.7826
+      },
+      "recommended_action": "[CRITICAL_UNDER_2H] Mine up to 3 independent primary sources before 2026-12-10T12:00:00.000Z (26m / 0.44h remaining; $5.08 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 26.38,
+      "cutoff_urgency_tier": "critical_under_2h",
+      "pot_density_score": 0.4704,
+      "judge_fetchability_bonus": 0.1,
+      "imminent_cutoff_priority": 0.9655
+    },
+    {
+      "rank": 5,
+      "ev_score": 70.79,
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "delphi_url": "https://delphi.fyi/market/2b52d45b-4c66-47f1-b7c7-5656f8a01e5f",
+      "question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
+      "category": "cities_local",
+      "category_label": "Cities and local",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.4028,
+      "odds_no": 0.5972,
+      "judgement_pot_remaining_usdc": 5.92,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 35.92,
+      "evidence_cutoff_at": "2026-12-10T18:30:00.000Z",
+      "closes_at": "2026-12-11T18:30:00.000Z",
+      "hours_until_cutoff": 6.94,
+      "hours_until_close": 30.94,
+      "settles_before_competition_close": false,
+      "primary_source_urls": [
+        "https://caqm.nic.in/landingpage/pages/grap/grap-orders",
+        "https://pib.gov.in"
+      ],
+      "primary_source_domains": [
+        "caqm.nic.in",
+        "pib.gov.in"
+      ],
+      "non_primary_data_sources": [],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if CAQM publishes an order on its official website (caqm.nic.in) or via a PIB press release (pib.gov.in) invoking GRAP Stage III (Severe, AQI 401–450) or Stage IV (Severe+, AQI > 450) for Delhi-NCR, wit...",
+      "score_breakdown": {
+        "pot_score": 0.5002,
+        "pot_density_score": 0.5002,
+        "odds_entropy_score": 0.9726,
+        "primary_verifiability_score": 0.88,
+        "cutoff_urgency_score": 0.5143,
+        "imminent_cutoff_priority": 0.4212,
+        "judge_fetchability_bonus": 0.13,
+        "judge_fetchability_score": 0.913
+      },
+      "recommended_action": "[STANDARD_6H_TO_12H] Mine up to 3 independent primary sources before 2026-12-10T18:30:00.000Z (416m / 6.94h remaining; $5.92 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 416.38,
+      "cutoff_urgency_tier": "standard_6h_to_12h",
+      "pot_density_score": 0.5002,
+      "judge_fetchability_bonus": 0.13,
+      "imminent_cutoff_priority": 0.4212
+    },
+    {
+      "rank": 6,
+      "ev_score": 70.62,
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "delphi_url": "https://delphi.fyi/market/58a7ecf8-db0c-4ba9-8289-aa2b7019b230",
+      "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+      "category": "local_language",
+      "category_label": "Local-language sources",
+      "market_tier": "B",
+      "wave": 1,
+      "odds_yes": 0.7035,
+      "odds_no": 0.2965,
+      "judgement_pot_remaining_usdc": 12.34,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 42.34,
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "closes_at": "2026-12-11T23:59:59.000Z",
+      "hours_until_cutoff": 12.44,
+      "hours_until_close": 36.44,
+      "settles_before_competition_close": false,
+      "primary_source_urls": [
+        "https://www.assemblee-nationale.fr/",
+        "https://www.legifrance.gouv.fr/",
+        "https://www.reuters.com/"
+      ],
+      "primary_source_domains": [
+        "assemblee-nationale.fr",
+        "legifrance.gouv.fr",
+        "reuters.com"
+      ],
+      "non_primary_data_sources": [
+        "https://www.lemonde.fr/"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the French Prime Minister formally invokes Article 49, alinéa 3 of the Constitution on the projet de loi de financement de la sécurité sociale (PLFSS) for 2027 strictly after 2026-11-28T00:00:00Z and...",
+      "score_breakdown": {
+        "pot_score": 0.7279,
+        "pot_density_score": 0.7279,
+        "odds_entropy_score": 0.877,
+        "primary_verifiability_score": 0.88,
+        "cutoff_urgency_score": 0.4234,
+        "imminent_cutoff_priority": 0.3141,
+        "judge_fetchability_bonus": 0.105,
+        "judge_fetchability_score": 0.8043
+      },
+      "recommended_action": "[EXTENDED_OVER_12H] Mine up to 3 independent primary sources before 2026-12-10T23:59:59.000Z (746m / 12.44h remaining; $12.34 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 746.36,
+      "cutoff_urgency_tier": "extended_over_12h",
+      "pot_density_score": 0.7279,
+      "judge_fetchability_bonus": 0.105,
+      "imminent_cutoff_priority": 0.3141
+    },
+    {
+      "rank": 7,
+      "ev_score": 68.3,
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "delphi_url": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
+      "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "category": "votes_government",
+      "category_label": "Votes and government",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.5265,
+      "odds_no": 0.4734,
+      "judgement_pot_remaining_usdc": 3.66,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 33.66,
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "closes_at": "2026-12-11T12:00:00.000Z",
+      "hours_until_cutoff": 0.44,
+      "hours_until_close": 24.44,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://main.knesset.gov.il"
+      ],
+      "primary_source_domains": [
+        "main.knesset.gov.il"
+      ],
+      "non_primary_data_sources": [
+        "https://www.timesofisrael.com",
+        "https://www.haaretz.com",
+        "https://www.jta.org"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirm...",
+      "score_breakdown": {
+        "pot_score": 0.4199,
+        "pot_density_score": 0.4199,
+        "odds_entropy_score": 0.998,
+        "primary_verifiability_score": 0.78,
+        "cutoff_urgency_score": 0.9259,
+        "imminent_cutoff_priority": 0.9655,
+        "judge_fetchability_bonus": -0.075,
+        "judge_fetchability_score": 0.0217
+      },
+      "recommended_action": "[CRITICAL_UNDER_2H] Mine up to 3 independent primary sources before 2026-12-10T12:00:00.000Z (26m / 0.44h remaining; $3.66 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 26.38,
+      "cutoff_urgency_tier": "critical_under_2h",
+      "pot_density_score": 0.4199,
+      "judge_fetchability_bonus": -0.075,
+      "imminent_cutoff_priority": 0.9655
+    }
+  ],
+  "all_eligible_ranked": [
+    {
+      "rank": 1,
+      "ev_score": 96.24,
+      "market_address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "delphi_url": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+      "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "category": "official_statistics",
+      "category_label": "Official statistics",
+      "market_tier": "A",
+      "wave": 2,
+      "odds_yes": 0.3405,
+      "odds_no": 0.6595,
+      "judgement_pot_remaining_usdc": 15.96,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 45.96,
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "closes_at": "2026-12-11T11:00:00.000Z",
+      "hours_until_cutoff": 0.44,
+      "hours_until_close": 23.44,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
+        "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
+        "https://www.ibge.gov.br/en/indicators.html"
+      ],
+      "primary_source_domains": [
+        "ibge.gov.br",
+        "agenciadenoticias.ibge.gov.br"
+      ],
+      "non_primary_data_sources": [],
+      "resolution_summary": "Resolution criteria: - \"Yes, ≥0.35%\": Wins if the IBGE official release of the November 2026 IPCA, published strictly after 2026-11-27T16:43:59.066Z and at or before 2026-12-11T19:00:00.000Z, reports a monthly change (variação mensal) of...",
+      "score_breakdown": {
+        "pot_score": 0.8568,
+        "pot_density_score": 0.8568,
+        "odds_entropy_score": 0.9253,
+        "primary_verifiability_score": 0.96,
+        "cutoff_urgency_score": 0.9259,
+        "imminent_cutoff_priority": 0.9655,
+        "judge_fetchability_bonus": 0.15,
+        "judge_fetchability_score": 1.0
+      },
+      "recommended_action": "[CRITICAL_UNDER_2H] Mine up to 3 independent primary sources before 2026-12-10T12:00:00.000Z (26m / 0.44h remaining; $15.96 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 26.38,
+      "cutoff_urgency_tier": "critical_under_2h",
+      "pot_density_score": 0.8568,
+      "judge_fetchability_bonus": 0.15,
+      "imminent_cutoff_priority": 0.9655
+    },
+    {
+      "rank": 2,
+      "ev_score": 85.93,
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "delphi_url": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
+      "question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "category": "niche_communities",
+      "category_label": "Niche communities",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.7655,
+      "odds_no": 0.2345,
+      "judgement_pot_remaining_usdc": 13.01,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 43.01,
+      "evidence_cutoff_at": "2026-12-10T14:00:00.000Z",
+      "closes_at": "2026-12-11T13:55:00.000Z",
+      "hours_until_cutoff": 2.44,
+      "hours_until_close": 26.36,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://worldchampionship.fide.com/",
+        "https://www.fide.com/"
+      ],
+      "primary_source_domains": [
+        "worldchampionship.fide.com",
+        "fide.com"
+      ],
+      "non_primary_data_sources": [
+        "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes, no tiebreak needed\": Wins if, strictly after 2026-11-27T16:52:51.013Z and at or before 2026-12-11T21:55:00.000Z, the official match score published on the FIDE World Championship Match 2026 website shows that...",
+      "score_breakdown": {
+        "pot_score": 0.7519,
+        "pot_density_score": 0.7519,
+        "odds_entropy_score": 0.7858,
+        "primary_verifiability_score": 0.8,
+        "cutoff_urgency_score": 0.9446,
+        "imminent_cutoff_priority": 0.9424,
+        "judge_fetchability_bonus": 0.13,
+        "judge_fetchability_score": 0.913
+      },
+      "recommended_action": "[URGENT_UNDER_4H] Mine up to 3 independent primary sources before 2026-12-10T14:00:00.000Z (146m / 2.44h remaining; $13.01 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 146.38,
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "pot_density_score": 0.7519,
+      "judge_fetchability_bonus": 0.13,
+      "imminent_cutoff_priority": 0.9424
+    },
+    {
+      "rank": 3,
+      "ev_score": 83.28,
+      "market_address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "delphi_url": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
+      "question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "category": "votes_government",
+      "category_label": "Votes and government",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.3927,
+      "odds_no": 0.6073,
+      "judgement_pot_remaining_usdc": 10.64,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 40.64,
+      "evidence_cutoff_at": "2026-12-10T14:59:00.000Z",
+      "closes_at": "2026-12-11T14:59:00.000Z",
+      "hours_until_cutoff": 3.42,
+      "hours_until_close": 27.42,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://www.shugiin.go.jp/internet/index.nsf/html/index_e.htm"
+      ],
+      "primary_source_domains": [
+        "shugiin.go.jp"
+      ],
+      "non_primary_data_sources": [
+        "https://www.japantimes.co.jp"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the House of Representatives passes a resolution to extend the current Diet session beyond December 12, 2026, with the vote occurring strictly after 2026-11-27T16:54:14.660Z and at or before 2026-12-...",
+      "score_breakdown": {
+        "pot_score": 0.6678,
+        "pot_density_score": 0.6678,
+        "odds_entropy_score": 0.9665,
+        "primary_verifiability_score": 0.84,
+        "cutoff_urgency_score": 0.9165,
+        "imminent_cutoff_priority": 0.9031,
+        "judge_fetchability_bonus": 0.075,
+        "judge_fetchability_score": 0.6739
+      },
+      "recommended_action": "[URGENT_UNDER_4H] Mine up to 3 independent primary sources before 2026-12-10T14:59:00.000Z (205m / 3.42h remaining; $10.64 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 205.38,
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "pot_density_score": 0.6678,
+      "judge_fetchability_bonus": 0.075,
+      "imminent_cutoff_priority": 0.9031
+    },
+    {
+      "rank": 4,
+      "ev_score": 79.18,
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "delphi_url": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
+      "question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "category": "votes_government",
+      "category_label": "Votes and government",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.6724,
+      "odds_no": 0.3276,
+      "judgement_pot_remaining_usdc": 5.08,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 35.08,
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "closes_at": "2026-12-11T12:00:00.000Z",
+      "hours_until_cutoff": 0.44,
+      "hours_until_close": 24.44,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://www.assembly.go.kr/en/main.do"
+      ],
+      "primary_source_domains": [
+        "assembly.go.kr"
+      ],
+      "non_primary_data_sources": [
+        "https://en.yna.co.kr",
+        "https://koreajoongangdaily.joins.com",
+        "https://www.koreaherald.com"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the South Korean National Assembly passes a motion to impeach Chief Justice Jo Hee-de (also written Cho Hee-dae) strictly after 2026-11-27T16:46:47.686Z and at or before 2026-12-11T12:00:00.000Z. - \"...",
+      "score_breakdown": {
+        "pot_score": 0.4704,
+        "pot_density_score": 0.4704,
+        "odds_entropy_score": 0.9125,
+        "primary_verifiability_score": 0.78,
+        "cutoff_urgency_score": 0.9259,
+        "imminent_cutoff_priority": 0.9655,
+        "judge_fetchability_bonus": 0.1,
+        "judge_fetchability_score": 0.7826
+      },
+      "recommended_action": "[CRITICAL_UNDER_2H] Mine up to 3 independent primary sources before 2026-12-10T12:00:00.000Z (26m / 0.44h remaining; $5.08 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 26.38,
+      "cutoff_urgency_tier": "critical_under_2h",
+      "pot_density_score": 0.4704,
+      "judge_fetchability_bonus": 0.1,
+      "imminent_cutoff_priority": 0.9655
+    },
+    {
+      "rank": 5,
+      "ev_score": 70.79,
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "delphi_url": "https://delphi.fyi/market/2b52d45b-4c66-47f1-b7c7-5656f8a01e5f",
+      "question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
+      "category": "cities_local",
+      "category_label": "Cities and local",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.4028,
+      "odds_no": 0.5972,
+      "judgement_pot_remaining_usdc": 5.92,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 35.92,
+      "evidence_cutoff_at": "2026-12-10T18:30:00.000Z",
+      "closes_at": "2026-12-11T18:30:00.000Z",
+      "hours_until_cutoff": 6.94,
+      "hours_until_close": 30.94,
+      "settles_before_competition_close": false,
+      "primary_source_urls": [
+        "https://caqm.nic.in/landingpage/pages/grap/grap-orders",
+        "https://pib.gov.in"
+      ],
+      "primary_source_domains": [
+        "caqm.nic.in",
+        "pib.gov.in"
+      ],
+      "non_primary_data_sources": [],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if CAQM publishes an order on its official website (caqm.nic.in) or via a PIB press release (pib.gov.in) invoking GRAP Stage III (Severe, AQI 401–450) or Stage IV (Severe+, AQI > 450) for Delhi-NCR, wit...",
+      "score_breakdown": {
+        "pot_score": 0.5002,
+        "pot_density_score": 0.5002,
+        "odds_entropy_score": 0.9726,
+        "primary_verifiability_score": 0.88,
+        "cutoff_urgency_score": 0.5143,
+        "imminent_cutoff_priority": 0.4212,
+        "judge_fetchability_bonus": 0.13,
+        "judge_fetchability_score": 0.913
+      },
+      "recommended_action": "[STANDARD_6H_TO_12H] Mine up to 3 independent primary sources before 2026-12-10T18:30:00.000Z (416m / 6.94h remaining; $5.92 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 416.38,
+      "cutoff_urgency_tier": "standard_6h_to_12h",
+      "pot_density_score": 0.5002,
+      "judge_fetchability_bonus": 0.13,
+      "imminent_cutoff_priority": 0.4212
+    },
+    {
+      "rank": 6,
+      "ev_score": 70.62,
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "delphi_url": "https://delphi.fyi/market/58a7ecf8-db0c-4ba9-8289-aa2b7019b230",
+      "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+      "category": "local_language",
+      "category_label": "Local-language sources",
+      "market_tier": "B",
+      "wave": 1,
+      "odds_yes": 0.7035,
+      "odds_no": 0.2965,
+      "judgement_pot_remaining_usdc": 12.34,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 42.34,
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "closes_at": "2026-12-11T23:59:59.000Z",
+      "hours_until_cutoff": 12.44,
+      "hours_until_close": 36.44,
+      "settles_before_competition_close": false,
+      "primary_source_urls": [
+        "https://www.assemblee-nationale.fr/",
+        "https://www.legifrance.gouv.fr/",
+        "https://www.reuters.com/"
+      ],
+      "primary_source_domains": [
+        "assemblee-nationale.fr",
+        "legifrance.gouv.fr",
+        "reuters.com"
+      ],
+      "non_primary_data_sources": [
+        "https://www.lemonde.fr/"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the French Prime Minister formally invokes Article 49, alinéa 3 of the Constitution on the projet de loi de financement de la sécurité sociale (PLFSS) for 2027 strictly after 2026-11-28T00:00:00Z and...",
+      "score_breakdown": {
+        "pot_score": 0.7279,
+        "pot_density_score": 0.7279,
+        "odds_entropy_score": 0.877,
+        "primary_verifiability_score": 0.88,
+        "cutoff_urgency_score": 0.4234,
+        "imminent_cutoff_priority": 0.3141,
+        "judge_fetchability_bonus": 0.105,
+        "judge_fetchability_score": 0.8043
+      },
+      "recommended_action": "[EXTENDED_OVER_12H] Mine up to 3 independent primary sources before 2026-12-10T23:59:59.000Z (746m / 12.44h remaining; $12.34 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 746.36,
+      "cutoff_urgency_tier": "extended_over_12h",
+      "pot_density_score": 0.7279,
+      "judge_fetchability_bonus": 0.105,
+      "imminent_cutoff_priority": 0.3141
+    },
+    {
+      "rank": 7,
+      "ev_score": 68.3,
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "delphi_url": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
+      "question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "category": "votes_government",
+      "category_label": "Votes and government",
+      "market_tier": "B",
+      "wave": 2,
+      "odds_yes": 0.5265,
+      "odds_no": 0.4734,
+      "judgement_pot_remaining_usdc": 3.66,
+      "settlement_pot_remaining_usdc": 30.0,
+      "total_pot_remaining_usdc": 33.66,
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "closes_at": "2026-12-11T12:00:00.000Z",
+      "hours_until_cutoff": 0.44,
+      "hours_until_close": 24.44,
+      "settles_before_competition_close": true,
+      "primary_source_urls": [
+        "https://main.knesset.gov.il"
+      ],
+      "primary_source_domains": [
+        "main.knesset.gov.il"
+      ],
+      "non_primary_data_sources": [
+        "https://www.timesofisrael.com",
+        "https://www.haaretz.com",
+        "https://www.jta.org"
+      ],
+      "resolution_summary": "Resolution criteria: - \"Yes\": Wins if the Knesset holds a confidence vote that approves a new government led by Gadi Eisenkot as Prime Minister strictly after 2026-11-27T16:45:08.462Z and at or before 2026-12-11T12:00:00.000Z, as confirm...",
+      "score_breakdown": {
+        "pot_score": 0.4199,
+        "pot_density_score": 0.4199,
+        "odds_entropy_score": 0.998,
+        "primary_verifiability_score": 0.78,
+        "cutoff_urgency_score": 0.9259,
+        "imminent_cutoff_priority": 0.9655,
+        "judge_fetchability_bonus": -0.075,
+        "judge_fetchability_score": 0.0217
+      },
+      "recommended_action": "[CRITICAL_UNDER_2H] Mine up to 3 independent primary sources before 2026-12-10T12:00:00.000Z (26m / 0.44h remaining; $3.66 judgement + $30.00 settlement pot)",
+      "minutes_until_cutoff": 26.38,
+      "cutoff_urgency_tier": "critical_under_2h",
+      "pot_density_score": 0.4199,
+      "judge_fetchability_bonus": -0.075,
+      "imminent_cutoff_priority": 0.9655
+    }
+  ],
+  "excluded_open_markets": [
+    {
+      "market_address": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+      "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+      "category": "releases_standards",
+      "market_tier": "B",
+      "odds_yes": 0.8896,
+      "judgement_pot_remaining_usdc": 15.29,
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "hours_until_cutoff": 12.44,
+      "exclusion_reasons": [
+        "extreme_odds_low_ev(yes=0.890)"
+      ],
+      "minutes_until_cutoff": 746.36
+    }
+  ]
+}

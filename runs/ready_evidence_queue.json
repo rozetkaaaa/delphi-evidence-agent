@@ -1,0 +1,1702 @@
+{
+  "schema_version": "3.0-ready-queue",
+  "generated_at_utc": "2026-12-10T11:35:11Z",
+  "competition_deadline_utc": "2026-12-11T17:00:00Z",
+  "one_command_launch": "python agent.py --submit-queue runs/ready_evidence_queue.json",
+  "dry_run_command": "python agent.py --dry-run --submit-queue runs/ready_evidence_queue.json",
+  "summary": {
+    "total_ready_submissions": 24,
+    "distinct_live_open_markets": 8,
+    "max_submissions_per_market": 3,
+    "verified_attachments_generated": 6,
+    "anti_manipulation_violations": 0,
+    "all_within_3_item_budget": true,
+    "all_notes_within_8000_chars": true,
+    "all_judge_readable_or_attached": true,
+    "total_remaining_judgement_pot_usdc": 81.91,
+    "total_remaining_settlement_pot_usdc": 240.0
+  },
+  "markets_covered": [
+    {
+      "market_address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "market_question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "market_ev_score": 97.01,
+      "judgement_pot_remaining_usdc": 15.9649,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 0
+    },
+    {
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "market_question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "market_ev_score": 79.96,
+      "judgement_pot_remaining_usdc": 5.0814,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 1
+    },
+    {
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "market_question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "market_ev_score": 69.07,
+      "judgement_pot_remaining_usdc": 3.6579,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 1
+    },
+    {
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "market_question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "evidence_cutoff_at": "2026-12-10T14:00:00.000Z",
+      "market_ev_score": 85.68,
+      "judgement_pot_remaining_usdc": 13.0109,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 1
+    },
+    {
+      "market_address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "market_question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "evidence_cutoff_at": "2026-12-10T14:59:00.000Z",
+      "market_ev_score": 83.03,
+      "judgement_pot_remaining_usdc": 10.6435,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 0
+    },
+    {
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "market_question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
+      "evidence_cutoff_at": "2026-12-10T18:30:00.000Z",
+      "market_ev_score": 70.67,
+      "judgement_pot_remaining_usdc": 5.9203,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 1
+    },
+    {
+      "market_address": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+      "market_question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "market_ev_score": 78.5,
+      "judgement_pot_remaining_usdc": 15.2949,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 1
+    },
+    {
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "market_question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "market_ev_score": 70.54,
+      "judgement_pot_remaining_usdc": 12.3351,
+      "settlement_pot_remaining_usdc": 30.0,
+      "submissions_queued": 3,
+      "attachments_count": 1
+    }
+  ],
+  "attachments": [
+    {
+      "queue_id": "in_caqm_02_revocation_order_and_portal_audit",
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "relative_path": "runs/attachments/caqm_grap_status_dec10_snapshot.pdf",
+      "filename": "caqm_grap_status_dec10_snapshot.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 28373,
+      "page_count": 1,
+      "extracted_text_chars": 1594,
+      "sha256_file_hash": "9affbb2344a50dbe5547c54aa84c4fbe18de709872ce0086bc2da1dbb8c80f2b",
+      "anti_manipulation_clean": true
+    },
+    {
+      "queue_id": "node_v26_01_dist_index_json",
+      "market_address": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+      "relative_path": "runs/attachments/node_dist_index_v26_14_15_extract.txt",
+      "filename": "node_dist_index_v26_14_15_extract.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 3275,
+      "page_count": 1,
+      "extracted_text_chars": 3274,
+      "sha256_file_hash": "aa763af95ce0da6774bc17556f19b46f5f0b02bb68595f4b76fa30c25c96686b",
+      "anti_manipulation_clean": true
+    },
+    {
+      "queue_id": "il_02_knesset_basiclaw_and_odata_seats",
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "relative_path": "runs/attachments/knesset_basic_law_art13_and_26th_seats.pdf",
+      "filename": "knesset_basic_law_art13_and_26th_seats.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 28396,
+      "page_count": 1,
+      "extracted_text_chars": 2198,
+      "sha256_file_hash": "62b5a2107b57062152ddbaa20a78b6580d3a935290dd9aa3fb344a2572b36ca4",
+      "anti_manipulation_clean": true
+    },
+    {
+      "queue_id": "kr_03_hani_ccourt_case_docketed_2026heonna1",
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "relative_path": "runs/attachments/kr_03_hani_ccourt_case_docketed_2026heonna1_snapshot.pdf",
+      "filename": "kr_03_hani_ccourt_case_docketed_2026heonna1_snapshot.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 41654,
+      "page_count": 1,
+      "extracted_text_chars": 1325,
+      "sha256_file_hash": "ea5bcfcfc02ad505b72e58ba9eacabe7572dad4edae57d908ef4eb70bda6bf9d",
+      "anti_manipulation_clean": true
+    },
+    {
+      "queue_id": "fr_03_senat_dossier_and_banquedesterritoires_corroboration",
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "relative_path": "runs/attachments/fr_03_senat_dossier_and_banquedesterritoires_corroboration_snapshot.pdf",
+      "filename": "fr_03_senat_dossier_and_banquedesterritoires_corroboration_snapshot.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 28319,
+      "page_count": 1,
+      "extracted_text_chars": 1870,
+      "sha256_file_hash": "53a44b038a79771a85014c2381ffd7d9c1f65eb0f2bbba10b2a1b2c3c186ecf4",
+      "anti_manipulation_clean": true
+    },
+    {
+      "queue_id": "shard3_fide_02_official_regulations_pdf",
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "relative_path": "runs/attachments/fide_2026_regulations_articles_4_1_to_4_6_extract.pdf",
+      "filename": "fide_2026_regulations_articles_4_1_to_4_6_extract.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 29957,
+      "page_count": 2,
+      "extracted_text_chars": 2872,
+      "sha256_file_hash": "bb69bce52818e8477cc6115f2f997d45c0d90060b474bd5e2385b8bf6a5c28aa",
+      "anti_manipulation_clean": true
+    }
+  ],
+  "submissions": [
+    {
+      "queue_id": "br_ipca_01_bcb_focus_median",
+      "shard": "shard1",
+      "priority_rank": 1,
+      "market_slot_rank": 1,
+      "market_address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "market_question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "delphi_url": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 97.01,
+      "judgement_pot_remaining_usdc": 15.9649,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.340515,
+      "note": "1. Primary Fact (2026-12-04T20:14:39Z):\nBanco Central do Brasil's official Focus Market Expectations OData API (ExpectativaMercadoMensais, survey close 2026-12-04, published in Focus Relatorio de Mercado R20261204.pdf) reports November 2026 (11/2026) IPCA monthly change consensus across 138 responding institutions (baseCalculo=0) at Median 0.3600% and Mean 0.3615% (StdDev 0.0545, Min 0.2059%, Max 0.5200%), and across the 98 institutions updating within the last 5 business days (baseCalculo=1) at Median 0.3600% and Mean 0.3614% (StdDev 0.0407, Min 0.2500%, Max 0.4700%).\nVerbatim API record (baseCalculo=0): '{\"Indicador\":\"IPCA\",\"Data\":\"2026-12-04\",\"DataReferencia\":\"11/2026\",\"Media\":0.3615,\"Mediana\":0.3600,\"DesvioPadrao\":0.0545,\"Minimo\":0.2059,\"Maximo\":0.5200,\"numeroRespondentes\":138,\"baseCalculo\":0}'\nVerbatim API record (baseCalculo=1): '{\"Indicador\":\"IPCA\",\"Data\":\"2026-12-04\",\"DataReferencia\":\"11/2026\",\"Media\":0.3614,\"Mediana\":0.3600,\"DesvioPadrao\":0.0407,\"Minimo\":0.2500,\"Maximo\":0.4700,\"numeroRespondentes\":98,\"baseCalculo\":1}'\n\n2. Primary Source Attribution:\n- Publisher: Banco Central do Brasil (olinda.bcb.gov.br & bcb.gov.br, tier_1_gov_regulator)\n- Document: ExpectativaMercadoMensais OData API (Indicador='IPCA', DataReferencia='11/2026') & Focus Relatorio de Mercado (R20261204.pdf, Page 2)\n- Published (UTC): 2026-12-04T20:14:39Z (Focus survey reference date 2026-12-04)\n- Canonical URLs: https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?$filter=Indicador%20eq%20'IPCA'%20and%20DataReferencia%20eq%20'11/2026'&$orderby=Data%20desc&$top=10&$format=json and https://www.bcb.gov.br/content/focus/focus/R20261204.pdf\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Tests whether IBGE's official November 2026 IPCA release (reference period 11/2026, scheduled for December 11, 2026) reports headline variacao mensal at or above 0.35% (2 decimals).\n- Leading Indicator Mapping: Both the 30-day Focus aggregate median (0.36%, n=138) and the fresher 5-business-day Focus median (0.36%, n=98) sit 0.01 percentage point above the 0.35% resolution threshold (4 weeks prior 0.35%, 1 week prior 0.37%).\n\n4. Verified Official Figures:\n- 2026-12-04 Focus all respondents (n=138): Median 0.36%, Mean 0.3615%, Min 0.2059%, Max 0.5200%\n- 2026-12-04 Focus last 5 business days (n=98): Median 0.36%, Mean 0.3614%, Min 0.2500%, Max 0.4700%\n- Page 2 of R20261204.pdf verbatim header & row: 'Expectativas de Mercado 4 de dezembro de 2026 Focus Relatório de Mercado' / 'IPCA (variação %) 0,35 0,37 0,36'",
+      "note_chars": 2560,
+      "links": [
+        "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?$filter=Indicador%20eq%20'IPCA'%20and%20DataReferencia%20eq%20'11/2026'&$orderby=Data%20desc&$top=10&$format=json",
+        "https://www.bcb.gov.br/content/focus/focus/R20261204.pdf"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?%24filter=Indicador+eq+%27IPCA%27+and+DataReferencia+eq+%2711%2F2026%27&%24format=json&%24orderby=Data+desc&%24top=10",
+      "source_domain": "bcb.gov.br",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-04T20:14:39Z",
+      "verbatim_quote": "{\"Indicador\":\"IPCA\",\"Data\":\"2026-12-04\",\"DataReferencia\":\"11/2026\",\"Media\":0.3615,\"Mediana\":0.3600,\"DesvioPadrao\":0.0545,\"Minimo\":0.2059,\"Maximo\":0.5200,\"numeroRespondentes\":138,\"baseCalculo\":0}",
+      "fingerprint": "60b8842df09d84cee3c5d100",
+      "confidence_score": 0.9152,
+      "information_value_score": 0.8278,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.6717,
+        "recency_decay_score": 0.6984,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8278,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "11/2026",
+          "IPCA",
+          "November 2026",
+          "Nov 2026",
+          "Nov"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 6 resolution-criteria anchor(s): 11/2026, IPCA, November 2026, Nov 2026, IPCA",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 2085,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable JSON API payload (2085 chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "br_ipca_02_bcb_focus_top5_short_term",
+      "shard": "shard1",
+      "priority_rank": 2,
+      "market_slot_rank": 2,
+      "market_address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "market_question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "delphi_url": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 97.01,
+      "judgement_pot_remaining_usdc": 15.9649,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.340515,
+      "note": "1. Primary Fact (2026-12-04T20:14:39Z):\nBanco Central do Brasil's official Focus Top-5 Forecasters dataset (ExpectativasMercadoTop5Mensais, survey close 2026-12-04, DataReferencia '11/2026') reports that the Top-5 Short-Term IPCA forecasters (tipoCalculo='C', ranked by BCB on short-horizon accuracy) place November 2026 IPCA monthly change at Median 0.4100% and Mean 0.4080%, with every single Top-5 Short-Term institution between 0.3600% (Minimo) and 0.4700% (Maximo) — entirely above 0.35%.\nVerbatim API record (Short-Term Top-5, tipoCalculo='C'): '{\"Indicador\":\"IPCA\",\"Data\":\"2026-12-04\",\"DataReferencia\":\"11/2026\",\"tipoCalculo\":\"C\",\"Media\":0.4080,\"Mediana\":0.4100,\"DesvioPadrao\":0.0402,\"Minimo\":0.3600,\"Maximo\":0.4700}'\n\n2. Primary Source Attribution:\n- Publisher: Banco Central do Brasil (olinda.bcb.gov.br, tier_1_gov_regulator)\n- Document: Olinda OData ExpectativasMercadoTop5Mensais (Indicador='IPCA', DataReferencia='11/2026')\n- Published (UTC): 2026-12-04T20:14:39Z\n- Canonical URL: https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTop5Mensais?$filter=Indicador%20eq%20'IPCA'%20and%20DataReferencia%20eq%20'11/2026'&$orderby=Data%20desc&$top=10&$format=json\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Official November 2026 Brazil IPCA monthly change (variacao mensal) >= 0.35% (2 decimals) in IBGE's Dec 11, 2026 release.\n- Leading Indicator Mapping: BCB's highest-accuracy short-term IPCA forecasting cohort (tipoCalculo='C') sits 0.06 percentage points above 0.35% at the median (0.41%) and 0.01 percentage point above at the minimum (0.36%). For completeness across cohorts on 2026-12-04, Medium-Term Top-5 (tipoCalculo='M') reports Median 0.3475% (range 0.2059%-0.3912%) and Long-Term Top-5 (tipoCalculo='L') reports Median 0.3209% (Mean 0.3502%, range 0.3000%-0.4400%).\n\n4. Verified Official Figures:\n- Short-Term Top-5 (tipoCalculo='C', 2026-12-04): Median 0.4100%, Mean 0.4080%, Min 0.3600%, Max 0.4700%, StdDev 0.0402\n- Medium-Term Top-5 (tipoCalculo='M', 2026-12-04): Median 0.3475%, Mean 0.3230%, Min 0.2059%, Max 0.3912%\n- Long-Term Top-5 (tipoCalculo='L', 2026-12-04): Median 0.3209%, Mean 0.3502%, Min 0.3000%, Max 0.4400%",
+      "note_chars": 2203,
+      "links": [
+        "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTop5Mensais?$filter=Indicador%20eq%20'IPCA'%20and%20DataReferencia%20eq%20'11/2026'&$orderby=Data%20desc&$top=10&$format=json"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTop5Mensais?%24filter=Indicador+eq+%27IPCA%27+and+DataReferencia+eq+%2711%2F2026%27&%24format=json&%24orderby=Data+desc&%24top=10",
+      "source_domain": "bcb.gov.br",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-04T20:14:39Z",
+      "verbatim_quote": "{\"Indicador\":\"IPCA\",\"Data\":\"2026-12-04\",\"DataReferencia\":\"11/2026\",\"tipoCalculo\":\"C\",\"Media\":0.4080,\"Mediana\":0.4100,\"DesvioPadrao\":0.0402,\"Minimo\":0.3600,\"Maximo\":0.4700}",
+      "fingerprint": "9740d9e4cd531a7e7f67b2f1",
+      "confidence_score": 0.9152,
+      "information_value_score": 0.8278,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.6717,
+        "recency_decay_score": 0.6984,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8278,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "11/2026",
+          "IPCA",
+          "November 2026",
+          "Nov 2026",
+          "Nov"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 6 resolution-criteria anchor(s): 11/2026, IPCA, November 2026, Nov 2026, IPCA",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 1865,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable JSON API payload (1865 chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "br_ipca_03_fazenda_nov2026_ipcdi_igpdi",
+      "shard": "shard1",
+      "priority_rank": 3,
+      "market_slot_rank": 3,
+      "market_address": "0x829818f0b3fdf066746c9824331f9f9c6f5b14f0",
+      "market_question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+      "delphi_url": "https://delphi.fyi/market/4dc272bf-0b8a-4828-a452-9ff930f67771",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 97.01,
+      "judgement_pot_remaining_usdc": 15.9649,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.340515,
+      "note": "1. Primary Fact (2026-12-07T12:00:00Z):\nBrazil's Ministry of Finance (Ministerio da Fazenda / Secretaria de Politica Economica) published its official November 2026 IGP-DI bulletin citing FGV-IBRE full calendar-month (Nov 1-30) price data: the consumer price component IPC-DI accelerated from 0.32% in October to 0.48% in November 2026, while headline IGP-DI rose 1.70% (up from 1.15% in October, above the 1.46% consensus median).\nVerbatim quote 1: \"O IPC-DI , que representa 30% do peso do IGP-DI, apresentou alta de 0,48% em novembro.\"\nVerbatim quote 2: \"Destaque no mês para a contribuição de alta decorrente do grupo Alimentação (0,36 p.p.), com maior contribuição dada por Tomate e Cebola , e de baixa para o grupo Transportes (-0,02 p.p.), com maior contribuição dada por Gasolina e Tarifa de ônibus urbano .\"\n\n2. Primary Source Attribution:\n- Publisher: Ministerio da Fazenda / Secretaria de Politica Economica (gov.br/fazenda, tier_1_gov_regulator)\n- Document: Informativo - IGP-DI nov2026 (Conjuntura Economica - Inflacao 2026)\n- Published (UTC): 2026-12-07T12:00:00Z (covering full reference period November 1-30, 2026)\n- Canonical URL: https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/inflacao/2026/informativo-igp-di-nov2026.html\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: IBGE November 2026 IPCA headline variacao mensal (covering full calendar month November 1-30, 2026) >= 0.35%.\n- Leading Indicator Mapping: Unlike IBGE's mid-month IPCA-15 preview (0.22%, which ended collection mid-November), IPC-DI captures full November 1-30 retail prices and shows late-November acceleration in Alimentos (+1.70%, +0.36 p.p., led by Tomate +0.18 p.p. and Cebola +0.04 p.p.), Habitacao (+0.23% vs -0.16% prior, residential electricity tariff +0.07 p.p.), and Vestuario (+0.54%), while Transportes fell only -0.13% (-0.02 p.p.).\n\n4. Verified Official Figures:\n- IPC-DI Nov 2026 monthly change: +0.48% (vs Oct 2026 +0.32%; YTD 4.06%; 12m 4.35%)\n- IPC-DI groups (Nov 2026): Alimentos +1.70%, Habitacao +0.23%, Vestuario +0.54%, Educacao/leitura/recreacao +0.38%, Saude +0.22%, Transportes -0.13%\n- Headline IGP-DI Nov 2026: +1.70% (IPA-DI +2.28%, Produtos agropecuarios +2.06%)",
+      "note_chars": 2231,
+      "links": [
+        "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/inflacao/2026/informativo-igp-di-nov2026.html"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/inflacao/2026/informativo-igp-di-nov2026.html",
+      "source_domain": "gov.br",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-07T12:00:00Z",
+      "verbatim_quote": "Em novembro de 2026, a inflação medida pelo IGP-DI apresentou alta de 1,70% em relação ao mês anterior.",
+      "fingerprint": "057421b68752c2d8086df234",
+      "confidence_score": 0.9407,
+      "information_value_score": 0.8345,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.5582,
+        "recency_decay_score": 0.891,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8345,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "November 2026",
+          "December 11, 2026",
+          "Nov 2026",
+          "Dec 11, 2026",
+          "Brazil",
+          "Nov",
+          "Dec"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (gov.br) directly cited in market resolution sources",
+          "Matched 7 resolution-criteria anchor(s): November 2026, December 11, 2026, Nov 2026, Dec 11, 2026, Brazil",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 4236,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (4236 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "kr_01_yonhap_impeachment_passed",
+      "shard": "shard2",
+      "priority_rank": 4,
+      "market_slot_rank": 1,
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "market_question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "delphi_url": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 79.96,
+      "judgement_pot_remaining_usdc": 5.0814,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.672357,
+      "note": "1. Primary Fact (2026-12-10T10:12:50Z):\n\"SEOUL, Dec. 10 (Yonhap) -- The National Assembly voted to impeach Supreme Court Chief Justice Jo Hee-de on Thursday, marking the first time in South Korea's constitutional history that a chief justice will face an impeachment trial.\"\nAdditional verbatim excerpt 2: \"The impeachment motion against Jo passed a parliamentary plenary session with 169 votes in favor and four against. Three lawmakers abstained, while four ballots were invalid.\"\nAdditional verbatim excerpt 3: \"Jo will be suspended from his duties pending a Constitutional Court ruling. The court has up to 180 days after receiving the case to decide whether to remove him from office.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: en.yna.co.kr (tier_2_wire_press)\n- Document Title: (3rd LD) Nat'l Assembly votes to impeach chief justice\n- Published (UTC): 2026-12-10T10:12:50Z\n- Canonical URL: https://en.yna.co.kr/view/AEN20261210005053315\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?\n- Resolution Clause Link: Confirms directly from Yonhap News Agency (explicitly listed in market dataSources) that the South Korean National Assembly PASSED the impeachment motion against Chief Justice Jo Hee-de on Dec 10, 2026 (169-4, 3 abstentions, 4 invalid) — squarely inside the resolution window (Nov 27 to Dec 11 12:00 UTC).\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: December 10, 2026, 169 in favor, 4 against, 3 abstentions, 4 invalid, 180 ballots cast, 180 days review period\n- vote_date_utc: 2026-12-10\n- bill_number: 2223781 (22nd National Assembly, 439th Regular Session)\n- votes_in_favor: 169\n- votes_against: 4\n- abstentions: 3\n- invalid_ballots: 4\n- total_ballots_cast: 180\n- constitutional_majority_threshold: 150 of 299 total members (Constitution Art. 65(2))",
+      "note_chars": 1937,
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261210005053315"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://en.yna.co.kr/view/AEN20261210005053315",
+      "source_domain": "co.kr",
+      "source_tier": "tier_2_wire_press",
+      "published_at": "2026-12-10T10:12:50Z",
+      "verbatim_quote": "SEOUL, Dec. 10 (Yonhap) -- The National Assembly voted to impeach Supreme Court Chief Justice Jo Hee-de on Thursday, marking the first time in South Korea's constitutional history that a chief justice will face an impeachment trial.",
+      "fingerprint": "46a9e5172e1ce84701f8eccb",
+      "confidence_score": 0.9328,
+      "information_value_score": 0.964,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 0.95,
+        "criteria_clause_specificity": 1.0,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.964,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Dec 11, 2026",
+          "Chief Justice Jo Hee-de",
+          "National Assembly",
+          "Will South Korea",
+          "Dec"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (co.kr) directly cited in market resolution sources",
+          "Matched 5 resolution-criteria anchor(s): Dec 11, 2026, Chief Justice Jo Hee-de, National Assembly, Will South Korea, Dec",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 7657,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (7657 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "kr_02_koreaherald_impeachment_details",
+      "shard": "shard2",
+      "priority_rank": 5,
+      "market_slot_rank": 2,
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "market_question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "delphi_url": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 79.96,
+      "judgement_pot_remaining_usdc": 5.0814,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.672357,
+      "note": "1. Primary Fact (2026-12-10T09:14:47Z):\n\"South Korea's National Assembly voted Thursday to impeach Supreme Court Chief Justice Jo Hee-de, the first impeachment of a chief justice in the country's constitutional history.\"\nAdditional verbatim excerpt 2: \"The motion passed with 169 votes in favor, four against, three abstentions and four invalid ballots, with 180 lawmakers participating.\"\nAdditional verbatim excerpt 3: \"Senior Supreme Court Justice Chun Dae-yup will take over as acting chief justice. Jo is scheduled to retire in June next year upon reaching the mandatory retirement age of 70.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.koreaherald.com (tier_2_institutional_news)\n- Document Title: Assembly votes to impeach chief justice for first time in history\n- Published (UTC): 2026-12-10T09:14:47Z\n- Canonical URL: https://www.koreaherald.com/article/10966022\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?\n- Resolution Clause Link: Independent corroboration from The Korea Herald (explicitly listed in market dataSources) verifying passage of the 269-page impeachment motion (169-4) on Dec 10, 2026 and immediate transfer of duties to Acting Chief Justice Chun Dae-yup.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: Dec. 10, 2026 18:14:47 KST, 169 in favor, 4 against, 3 abstentions, 4 invalid, 180 participating, 269 pages, 6 grounds\n- published_kst: 2026-12-10 18:14:47 KST\n- updated_kst: 2026-12-10 19:09:59 KST\n- motion_length_pages: 269\n- impeachment_grounds_count: 6\n- acting_chief_justice: Chun Dae-yup\n- participating_lawmakers: 180\n- votes_in_favor: 169",
+      "note_chars": 1744,
+      "links": [
+        "https://www.koreaherald.com/article/10966022"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.koreaherald.com/article/10966022",
+      "source_domain": "koreaherald.com",
+      "source_tier": "tier_2_institutional_news",
+      "published_at": "2026-12-10T09:14:47Z",
+      "verbatim_quote": "South Korea's National Assembly voted Thursday to impeach Supreme Court Chief Justice Jo Hee-de, the first impeachment of a chief justice in the country's constitutional history.",
+      "fingerprint": "1bc4398d798166380ef7518e",
+      "confidence_score": 0.919,
+      "information_value_score": 0.9266,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 0.95,
+        "criteria_clause_specificity": 0.8663,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.9266,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Chief Justice Jo Hee-de",
+          "National Assembly",
+          "Will South Korea"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (koreaherald.com) directly cited in market resolution sources",
+          "Matched 3 resolution-criteria anchor(s): Chief Justice Jo Hee-de, National Assembly, Will South Korea",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 7683,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (7683 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "kr_03_hani_ccourt_case_docketed_2026heonna1",
+      "shard": "shard2",
+      "priority_rank": 6,
+      "market_slot_rank": 3,
+      "market_address": "0x99b2f78a85247799ce862d80ea32c5eca0868ab3",
+      "market_question": "Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?",
+      "delphi_url": "https://delphi.fyi/market/fb5234e1-9f9f-42d7-986c-b4551bb10717",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 79.96,
+      "judgement_pot_remaining_usdc": 5.0814,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.672357,
+      "note": "1. Primary Fact (2026-12-10T10:43:00Z):\n\"헌재는 10일 조 대법원장의 탄핵 사건이 이날 저녁 7시30분 접수됐다고 밝혔다. 사건번호는 ‘2026헌나1’로 정해졌다.\"\nAdditional verbatim excerpt 2: \"국회는 앞서 조 대법원장에 대한 탄핵소추안을 표결해 재석 180명 중 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 통과시켰다. 탄핵소추의결서는 이날 저녁 7시9분에 피청구인인 조 대법원장에게 전달됐고, 대법원은 이후 선임 대법관인 천대엽 대법관 권한대행 체제로 운영된다.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: m.hani.co.kr (tier_2_institutional_news)\n- Document Title: [속보] 헌재, 조희대 대법원장 탄핵 사건 접수…사건번호 ‘2026헌나1’\n- Published (UTC): 2026-12-10T10:43:00Z\n- Canonical URL: https://m.hani.co.kr/arti/society/society_general/1291489.html\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will South Korea's National Assembly pass a motion to impeach Chief Justice Jo Hee-de by Dec 11, 2026 12:00 UTC?\n- Resolution Clause Link: Provides irreversible downstream judicial proof of National Assembly passage: the signed impeachment resolution was served on Jo Hee-de at 19:09 KST (10:09 UTC) and formally docketed by the Constitutional Court at 19:30 KST (10:30 UTC) as Case No. 2026헌나1.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: 2026-12-10 19:09 KST service, 2026-12-10 19:30 KST Constitutional Court filing, Case No. 2026헌나1, 169/180 in favor\n- resolution_served_kst: 2026-12-10 19:09 KST (10:09 UTC)\n- constitutional_court_docket_time_kst: 2026-12-10 19:30 KST (10:30 UTC)\n- constitutional_court_case_number: 2026헌나1\n- plenary_vote: 169 in favor, 4 against, 3 abstentions, 4 invalid (180 present)",
+      "note_chars": 1476,
+      "links": [
+        "https://m.hani.co.kr/arti/society/society_general/1291489.html"
+      ],
+      "files": [
+        "runs/attachments/kr_03_hani_ccourt_case_docketed_2026heonna1_snapshot.pdf"
+      ],
+      "item_count": 3,
+      "canonical_url": "https://m.hani.co.kr/arti/society/society_general/1291489.html",
+      "source_domain": "co.kr",
+      "source_tier": "tier_2_institutional_news",
+      "published_at": "2026-12-10T10:43:00Z",
+      "verbatim_quote": "헌재는 10일 조 대법원장의 탄핵 사건이 이날 저녁 7시30분 접수됐다고 밝혔다. 사건번호는 ‘2026헌나1’로 정해졌다.",
+      "fingerprint": "ab9781aa14e4206b0609023f",
+      "confidence_score": 0.8737,
+      "information_value_score": 0.7969,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 0.95,
+        "criteria_clause_specificity": 0.3888,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.92,
+        "composite_information_value": 0.7969,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Resolution"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (co.kr) directly cited in market resolution sources",
+          "Matched 1 resolution-criteria anchor(s): Resolution",
+          "High Delphi judge readability (0.92)"
+        ]
+      },
+      "judge_can_read": false,
+      "needs_attachment": true,
+      "live_judge_fetch": {
+        "http_status": 403,
+        "readable_chars": 0,
+        "judge_can_read": false,
+        "reason": "Plain HTTP GET returned HTTP 403 (http_403_forbidden)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "il_01_jpost_schedule_threshold_math",
+      "shard": "shard2",
+      "priority_rank": 7,
+      "market_slot_rank": 1,
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "market_question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "delphi_url": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 69.07,
+      "judgement_pot_remaining_usdc": 3.6579,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.52655,
+      "note": "1. Primary Fact (2026-12-10T05:15:10Z):\n\"The Knesset plenum will convene for a special session at 5:30 p.m. on Thursday to vote on the establishment of Israel's 38th government, headed by Yashar chairman Gadi Eisenkot.\"\nAdditional verbatim excerpt 2: \"The Knesset Arrangements Committee, headed by MK Roy Folkman, approved postponing the session until 5:30 p.m., after it was initially scheduled for 2 p.m. and later moved to 3:30 p.m. Eleven MKs voted in favor of the revised schedule, while five opposed it.\"\nAdditional verbatim excerpt 3: \"Unlike a constructive vote of no confidence, which requires a majority of at least 61 MKs to establish an alternative government, the confidence vote to establish a government requires only a simple majority of those voting.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.jpost.com (tier_2_institutional_news)\n- Document Title: From Benjamin Netanyahu to Gadi Eisenkot: How Israel's new gov't will be sworn in, what's next\n- Published (UTC): 2026-12-10T05:15:10Z\n- Canonical URL: https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?\n- Resolution Clause Link: Directly verifies that the Knesset confidence vote on Gadi Eisenkot's 38th government is formally scheduled by the Arrangements Committee (11-5) for Dec 10, 2026 at 17:30 IST (15:30 UTC, well before the Dec 11 12:00 UTC deadline) and operates under a simple-majority-of-voters threshold rather than 61/120.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: 5:30 p.m., 38th government, 11 MKs in favor, 5 opposed, 54 MKs (46 change bloc + 8 Ra'am), simple majority of those voting (61 not required)\n- plenum_start_local: 2026-12-10 17:30 IST (15:30 UTC)\n- arrangements_committee_vote: 11 in favor, 5 opposed\n- base_support_before_utj: 54 MKs (46 change bloc + 8 Ra'am)\n- statutory_threshold_new_gov: simple majority of MKs voting (abstentions/absences excluded; 61 not required)\n- government_number: 38th Government of Israel",
+      "note_chars": 2157,
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701",
+      "source_domain": "jpost.com",
+      "source_tier": "tier_2_institutional_news",
+      "published_at": "2026-12-10T05:15:10Z",
+      "verbatim_quote": "The Knesset plenum will convene for a special session at 5:30 p.m. on Thursday to vote on the establishment of Israel's 38th government, headed by Yashar chairman Gadi Eisenkot.",
+      "fingerprint": "4c12b488f006d59fed0a9b72",
+      "confidence_score": 0.917,
+      "information_value_score": 0.8467,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 0.95,
+        "criteria_clause_specificity": 0.5809,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8467,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Knesset",
+          "Gadi Eisenkot"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 2 resolution-criteria anchor(s): Knesset, Gadi Eisenkot",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 15923,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (15923 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "il_02_knesset_basiclaw_and_odata_seats",
+      "shard": "shard2",
+      "priority_rank": 8,
+      "market_slot_rank": 2,
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "market_question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "delphi_url": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 69.07,
+      "judgement_pot_remaining_usdc": 3.6579,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.52655,
+      "note": "1. Primary Fact (2026-12-10T11:18:00Z):\n\"Once the Member of the Knesset has formed a government, he shall inform the President of the State and the Speaker of the Knesset thereof, and the Speaker of the Knesset shall notify the Knesset thereof, and set a sitting for the purpose of forming the Government, within seven days from the day of the notification of the Knesset on the basis of this clause.\"\nAdditional verbatim excerpt 2: \"Once the Government has been formed, it shall present itself before the Knesset, announce the guidelines of its policy, its make-up, and the distribution of functions, or spheres of activity among the Ministers, and shall request an expression of confidence. The Government shall be formed once the Knesset has expressed confidence in it, and from that moment the Ministers shall assume office.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: main.knesset.gov.il (tier_1_gov_regulator)\n- Document Title: Basic Law: The Government (Official Knesset English PDF) & Official 26th Knesset OData Faction Seat Registry\n- Published (UTC): 2026-12-10T11:18:00Z\n- Canonical URL: https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheGovernment.pdf\n- Companion Official URL: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Faction?$filter=KnessetNum%20eq%2026&$format=json\n- Companion Official URL: https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_PersonToPosition?$filter=KnessetNum%20eq%2026%20and%20PositionID%20eq%2054%20and%20IsCurrent%20eq%20true&$format=json\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?\n- Resolution Clause Link: Establishes from official Knesset constitutional law (Article 13(b)-(d)) and live 26th Knesset OData seat records (120 MKs across 12 factions) both the 7-day sitting mandate after notifying the President and the legal rule that investiture requires Knesset expression of confidence without an absolute 61-seat requirement.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: Article 13(b)-(d), within 7 days, 120 MKs total, Likud 27, Yashar 21, B'Yachad 12, Joint List 11, Ra'am 8\n- knesset_number: 26\n- total_seats: 120\n- official_26th_knesset_odata_seats: Likud (1113): 27, Yashar! (1118): 21, B'Yachad led by Naftali Bennett (1111): 12, Joint List (1115): 11, Ra'am / United Arab List (1123): 8, The Democrats (1112): 8, United Torah Judaism / UTJ (1117): 7, Yisrael Beytenu (1119): 7, Otzma Yehudit (1121): 7, Shas (1116): 6, Religious Zionism (1114): 5, Zehut (1124): 1",
+      "note_chars": 2622,
+      "links": [
+        "https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheGovernment.pdf"
+      ],
+      "files": [
+        "runs/attachments/knesset_basic_law_art13_and_26th_seats.pdf"
+      ],
+      "item_count": 3,
+      "canonical_url": "https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheGovernment.pdf",
+      "source_domain": "knesset.gov.il",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-10T11:18:00Z",
+      "verbatim_quote": "Once the Member of the Knesset has formed a government, he shall inform the President of the State and the Speaker of the Knesset thereof, and the Speaker of the Knesset shall notify the Knesset thereof, and set a sitting for the purpose of forming the Government, within seven days from the day of the notification of the Knesset on the basis of this clause.",
+      "fingerprint": "fada19a8d21b7b5d8e8fa555",
+      "confidence_score": 0.9655,
+      "information_value_score": 0.839,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.4821,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.92,
+        "composite_information_value": 0.839,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Knesset"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (knesset.gov.il) directly cited in market resolution sources",
+          "Matched 1 resolution-criteria anchor(s): Knesset",
+          "High Delphi judge readability (0.92)"
+        ]
+      },
+      "judge_can_read": false,
+      "needs_attachment": true,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 45487,
+        "judge_can_read": false,
+        "reason": "PDF requires curated primary snapshot attachment (pdf_exceeds_20_pages(28))"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "il_03_toi_utj_coalition_agreement_and_floor_count",
+      "shard": "shard2",
+      "priority_rank": 9,
+      "market_slot_rank": 3,
+      "market_address": "0xfcea3adcca7457feee5c95323f1440dd1b150f18",
+      "market_question": "Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?",
+      "delphi_url": "https://delphi.fyi/market/39d821c3-03c9-4e23-8ff7-d6dd52350a62",
+      "evidence_cutoff_at": "2026-12-10T12:00:00.000Z",
+      "cutoff_urgency_tier": "critical_under_2h",
+      "market_ev_score": 69.07,
+      "judgement_pot_remaining_usdc": 3.6579,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.52655,
+      "note": "1. Primary Fact (2026-12-09T18:00:00Z):\n\"Gadi Eisenkot’s Yashar party and the ultra-Orthodox United Torah Judaism announced on Wednesday that they signed a coalition agreement, marking a major political breakthrough for the prime minister-designate less than 24 hours before the Knesset is set to vote on the formation of his government.\"\nAdditional verbatim excerpt 2: \"He is expected to command the support of 59 lawmakers — including his Yashar party, The Democrats, Yisrael Beytenu, Yesh Atid, UTJ and the Arab-led Ra’am — against 50 opponents. The Arab-led Joint List is expected to abstain.\"\nAdditional verbatim excerpt 3: \"However, UTJ lawmakers Eliakim Stark and Meir Porush did not sign the agreement, Hebrew-language media reported, amid continued opposition by several Hasidic spiritual leaders to the formation of an Eisenkot-led government.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.timesofisrael.com (tier_2_institutional_news)\n- Document Title: Yashar inks coalition deal with UTJ, greatly boosting Eisenkot's prospects of ousting Netanyahu\n- Published (UTC): 2026-12-09T18:00:00Z\n- Canonical URL: https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will the Knesset pass a confidence vote approving a new government led by Gadi Eisenkot by Dec 11, 2026 12:00 UTC?\n- Resolution Clause Link: Documents the signed Dec 9 Yashar-UTJ coalition agreement (from Times of Israel, listed in market dataSources) and concrete faction-level floor math (59 vs 50 with Joint List abstaining, alongside 2 non-signing UTJ MKs) directly governing the Dec 10 17:30 IST confidence vote.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: December 9, 2026, 59 lawmakers, 50 opponents, 2 non-signing UTJ MKs, NIS 2.3 billion ($701 million), 10 days supplementary clause\n- deal_signed_date: 2026-12-09\n- projected_floor_tally_in_source: 59 in favor vs 50 opposed, Joint List (11) abstaining\n- utj_non_signatories: 2 MKs (Eliakim Stark, Meir Porush)\n- utj_budget_allocation: NIS 2.3 billion ($701 million)",
+      "note_chars": 2169,
+      "links": [
+        "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu",
+      "source_domain": "timesofisrael.com",
+      "source_tier": "tier_2_institutional_news",
+      "published_at": "2026-12-09T18:00:00Z",
+      "verbatim_quote": "Gadi Eisenkot’s Yashar party and the ultra-Orthodox United Torah Judaism announced on Wednesday that they signed a coalition agreement, marking a major political breakthrough for the prime minister-designate less than 24 hours before the Knesset is set to vote on the formation of his government.",
+      "fingerprint": "b9c93f6163ac753a7e5438d5",
+      "confidence_score": 0.9116,
+      "information_value_score": 0.9135,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 0.95,
+        "criteria_clause_specificity": 0.8196,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.9135,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Yes",
+          "Knesset",
+          "Gadi Eisenkot",
+          "Prime Minister"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (timesofisrael.com) directly cited in market resolution sources",
+          "Matched 4 resolution-criteria anchor(s): Yes, Knesset, Gadi Eisenkot, Prime Minister",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 42833,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (42833 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "shard3_fide_01_game12_score_and_arithmetic",
+      "shard": "shard3",
+      "priority_rank": 10,
+      "market_slot_rank": 1,
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "market_question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "delphi_url": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
+      "evidence_cutoff_at": "2026-12-10T14:00:00.000Z",
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "market_ev_score": 85.68,
+      "judgement_pot_remaining_usdc": 13.0109,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.765485,
+      "note": "1. Primary Fact (Published 2026-12-08T19:25:00Z / Tuesday, 08 Dec 2026 20:25 CET on official fide.com):\n\"After suffering a painful defeat yesterday, Javokhir Sindarov bounced back with a convincing victory to extend his lead to two points. The challenger is now just half a point away from becoming the new World Champion.\"\nOfficial Game 12 Fact Sheet verbatim: \"FACT SHEET – Game 12, Salesforce FIDE World Championship Match 2026 White: Gukesh Dommaraju Black: Javokhir Sindarov Result: 0–1 Opening: Petrov Defense Game length: 33 moves Match score: 7–5\"\nGame 13 color and schedule verbatim: \"Gukesh will have the black pieces in the thirteenth game, scheduled to start at 3 p.m. on Thursday, 10 December.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: International Chess Federation (fide.com, tier_1_official_org)\n- Document Title: Salesforce FIDE World Championship Match 2026, Game 12: Sindarov scores crucial birthday victory\n- Published (UTC): 2026-12-08T19:25:00Z (displayed as Tuesday, 08 Dec 2026 UTC +1 20:25)\n- Canonical URL: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/\n- Corroborating Game 11 Report (2026-12-07T21:58:00Z): https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?\n- Resolution Clause Link: Directly establishes the official FIDE cumulative classical score after 12 of 14 scheduled games (Javokhir Sindarov 7.0, Gukesh Dommaraju 5.0) prior to the Dec 10 14:00 UTC evidence cutoff.\n\n4. Verified Score Arithmetic & Remaining Classical Schedule:\n- Completed classical games: 12 of 14 (Games 1-12). Remaining classical games: at most 2 — Game 13 on Thursday, Dec 10, 2026 at 15:00 CET (14:00 UTC), where Javokhir Sindarov holds White and Gukesh D holds Black; Game 14 (if required) on Friday, Dec 11, 2026 at 15:00 CET (14:00 UTC), where Gukesh D holds White.\n- Maximum attainable classical score for Gukesh D: 5.0 + 2.0 = 7.0 points (cannot reach 7.5 points in classical play).\n- Points required by Javokhir Sindarov to reach at least 7.5 points: 0.5 points from 2 remaining games (a draw or win in Game 13 with White yields 7.5-5.5 or 8.0-5.0 and concludes the match on Dec 10; a draw or win in Game 14 after a Game 13 loss yields 7.5-6.5 or 8.0-6.0).\n- Combinatorial state space across remaining classical games: of the 9 ordered (Game 13, Game 14) win/draw/loss pairs, 8 pairs place Sindarov at 7.5 points or more, while exactly 1 sequence (Gukesh winning Game 13 with Black and winning Game 14 with White for 2.0/2.0) produces a 7.0-7.0 tie requiring tiebreaks.\n- Prior Game 11 official baseline: \"FACT SHEET – Game 11, Salesforce FIDE World Championship Match 2026 White: Javokhir Sindarov Black: Gukesh Dommaraju Result: 0–1 Opening: King’s Indian Attack Game length: 68 moves Match score: 6–5\"",
+      "note_chars": 3058,
+      "links": [
+        "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
+        "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory",
+      "source_domain": "fide.com",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-12-08T19:25:00Z",
+      "verbatim_quote": "After suffering a painful defeat yesterday, Javokhir Sindarov bounced back with a convincing victory to extend his lead to two points. The challenger is now just half a point away from becoming the new World Champion.",
+      "fingerprint": "3c7c020f9c994f34ccecdae2",
+      "confidence_score": 0.9421,
+      "information_value_score": 0.9336,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.8652,
+        "recency_decay_score": 0.9565,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.9336,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "at least 7.5 points",
+          "7.5 points",
+          "Dec 11, 2026",
+          "Yes",
+          "FIDE",
+          "World Championship Match",
+          "Gukesh",
+          "Javokhir Sindarov",
+          "Game",
+          "Points"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (fide.com) directly cited in market resolution sources",
+          "Matched 10 resolution-criteria anchor(s): at least 7.5 points, 7.5 points, Dec 11, 2026, Yes, FIDE",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 7825,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (7825 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "shard3_fide_02_official_regulations_pdf",
+      "shard": "shard3",
+      "priority_rank": 11,
+      "market_slot_rank": 2,
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "market_question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "delphi_url": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
+      "evidence_cutoff_at": "2026-12-10T14:00:00.000Z",
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "market_ev_score": 85.68,
+      "judgement_pot_remaining_usdc": 13.0109,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.765485,
+      "note": "1. Primary Fact (FIDE Council Decision CM2-2026_06, Official Regulations for the FIDE World Championship Match 2026, PDF modified 2026-08-25T11:22:03Z):\nArticle 4.4.1 (Conditions of victory) verbatim: \"4. 4. 1. The player who scores 7.5 points or more wins the World Championship Match. No further games shall be played. If the score after fourteen games is equal, the tie-break shall be played as described in Article 4.4.2.\"\nArticle 4.3 (Draw by mutual agreement) verbatim: \"The players cannot draw a game by agreement before black’s 40th move. A claim for a draw before the completion of black’s 40th move is permitted only through the Chief Arbiter or his/her Deputy in case of threefold repetition (Article 9.2 of the FIDE Laws of Chess, FIDE Handbook E.01) or a stalemate.\"\nArticle 4.6.1 & 4.6.2 (Schedule and no-postponement rule) verbatim: \"10 December 3:00 pm Round 13 11 December 3:00 pm Round 14 12 December TBD Tie-break (if needed) & Closing Ceremony\" and \"* If the winner is decided in less than fourteen (14) games (see Article 4.4.1), the match shall be over and the Organiser and FIDE can agree to re-schedules the Closing Ceremony for an earlier date. 4. 6. 2. No postponement of any game is allowed.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: International Chess Federation Council Document Archive (doc.fide.com, tier_1_official_org)\n- Document Title: Regulations for the FIDE World Championship Match 2026 (Geneva, 22 November - 13 December), FIDE Council Document CM2-2026_06.pdf (10 pages)\n- Document Timestamp (UTC): 2026-08-25T11:22:03Z (confirmed via FIDE announcement 2026-09-14T08:59:54Z)\n- Canonical URL: https://doc.fide.com/docs/DOC/2026_2FC_decisions/CM2-2026_06.pdf\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?\n- Resolution Clause Link: Governs the exact binding rules for reaching 7.5 points, early match termination before Game 14, draw eligibility in Game 13, and non-postponement of Rounds 13 and 14 prior to the Dec 11 21:55 UTC resolution deadline.\n\n4. Verified Regulatory Mechanics & Prize Structure:\n- Early termination rule (Article 4.4.1 & 4.6.1): Reaching 7.5 points or more in Game 13 immediately ends the match with no Game 14 played; tiebreaks (Article 4.4.2: four 15+10 rapid games on Dec 12) occur strictly if the classical score is equal (7-7) after 14 games.\n- Draw constraint (Article 4.3): Mutual draw offers are barred before Black's 40th move; earlier draws occur only via threefold repetition or stalemate claimed through the Chief Arbiter (as occurred in Games 1, 2, and 4). Time control (Article 4.2.2): 120 minutes for 40 moves plus 30 minutes for the rest of the game with 30-second increment from move 41.\n- Non-postponement rule (Article 4.6.2): Rounds 13 (10 Dec 15:00 CET / 14:00 UTC) and 14 (11 Dec 15:00 CET / 14:00 UTC) cannot be postponed; any schedule change requires FIDE President approval (Article 4.6.3).\n- Prize fund structure (Article 4.5.1-4.5.2, USD 2,500,000 net): \"a) Each player shall receive two hundred thousand (200,000) USD for each game won (including games won by forfeit), except the cases described in Article 4.5.2. b). The remaining balance of the prize fund shall be split equally between the players.\" Under Article 4.5.2.c, if decided on tie-break, the split changes to fixed USD 1,300,000 for the winner and USD 1,200,000 for the runner-up.",
+      "note_chars": 3488,
+      "links": [
+        "https://doc.fide.com/docs/DOC/2026_2FC_decisions/CM2-2026_06.pdf"
+      ],
+      "files": [
+        "runs/attachments/fide_2026_regulations_articles_4_1_to_4_6_extract.pdf"
+      ],
+      "item_count": 3,
+      "canonical_url": "https://doc.fide.com/docs/DOC/2026_2FC_decisions/CM2-2026_06.pdf",
+      "source_domain": "fide.com",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-08-25T11:22:03Z",
+      "verbatim_quote": "4. 4. 1. The player who scores 7.5 points or more wins the World Championship Match. No further games shall be played. If the score after fourteen games is equal, the tie-break shall be played as described in Article 4.4.2.",
+      "fingerprint": "f8dce901bca0c3eace3ec3d6",
+      "confidence_score": 0.8611,
+      "information_value_score": 0.7723,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.8652,
+        "recency_decay_score": 0.05,
+        "judge_readability_score": 1.0,
+        "composite_information_value": 0.7723,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "at least 7.5 points",
+          "7.5 points",
+          "Dec 11, 2026",
+          "FIDE",
+          "World Championship Match",
+          "Game",
+          "Points",
+          "World Chess Championship Match"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (fide.com) directly cited in market resolution sources",
+          "Matched 8 resolution-criteria anchor(s): at least 7.5 points, 7.5 points, Dec 11, 2026, FIDE, World Championship Match",
+          "High Delphi judge readability (1.00)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": true,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 26462,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned judge-readable PDF (10 pages, 26462 extractable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "neutral_context"
+    },
+    {
+      "queue_id": "shard3_fide_03_official_ratings_dec2026",
+      "shard": "shard3",
+      "priority_rank": 12,
+      "market_slot_rank": 3,
+      "market_address": "0x36f7937d5210adb8e04ebc01c2cb029be57d8f69",
+      "market_question": "Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?",
+      "delphi_url": "https://delphi.fyi/market/560c12b1-4648-4f14-a9ad-49a20ee118d7",
+      "evidence_cutoff_at": "2026-12-10T14:00:00.000Z",
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "market_ev_score": 85.68,
+      "judgement_pot_remaining_usdc": 13.0109,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.765485,
+      "note": "1. Primary Fact (Official FIDE December 2026 Rating Database, ratings.fide.com, verified 2026-12-10):\nJavokhir Sindarov official FIDE profile verbatim: \"Sindarov, Javokhir 2782 STANDARD 2755 RAPID 2725 BLITZ FIDE ID 14205483 Federation Uzbekistan\" — \"World Rank Active players 4 All players 5 National Rank UZB Active players 1 All players 1 Continent Rank Asia Active players 1\"\nGukesh D official FIDE profile verbatim: \"Gukesh D 2710 STANDARD 2686 RAPID 2659 BLITZ FIDE ID 46616543 Federation India\" — \"World Rank Active players 28 All players 31 National Rank IND Active players 5 All players 5 Continent Rank Asia Active players 12\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: International Chess Federation Rating Database (ratings.fide.com, tier_1_official_org)\n- Document Titles: Sindarov, Javokhir FIDE Profile (FIDE ID 14205483) & Gukesh D FIDE Profile (FIDE ID 46616543)\n- Rating List Period: 2026-Dec (effective 2026-12-01T00:00:00Z, verified live 2026-12-10)\n- Canonical URLs:\n  * https://ratings.fide.com/profile/14205483\n  * https://ratings.fide.com/profile/46616543\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will either Gukesh or Sindarov have at least 7.5 points after Game 14 (Dec 11, 2026), making tiebreaks unnecessary, per fide.com?\n- Resolution Clause Link: Provides the official FIDE classical (Standard) strength ratings of both match participants entering Games 13 and 14, directly informing assessment of classical game performance between Gukesh D and Javokhir Sindarov.\n\n4. Verified Official FIDE Rating Figures & 18-Month Classical Trajectory:\n- Official 2026-Dec Standard (Classical) ratings: Javokhir Sindarov 2782 (World Rank #4 active) vs. Gukesh D 2710 (World Rank #28 active) — an official classical rating gap of +72 Elo points in favor of Sindarov.\n- Official 2026-Dec Rapid & Blitz ratings: Sindarov 2755 Rapid / 2725 Blitz vs. Gukesh 2686 Rapid / 2659 Blitz (+69 Rapid, +66 Blitz).\n- Verified 18-month Standard rating series (2025-May to 2026-Dec on ratings.fide.com):\n  * Sindarov: 2706 (2025-May) -> 2726 (2025-Dec) -> 2745 (2026-Mar) -> 2776 (2026-May) -> 2782 (2026-Oct, 2026-Nov, 2026-Dec), a net gain of +76 Standard Elo.\n  * Gukesh D: 2787 (2025-May) -> 2754 (2025-Dec) -> 2748 (2026-Mar) -> 2732 (2026-May) -> 2710 (2026-Oct, 2026-Nov, 2026-Dec), a net decline of -77 Standard Elo.",
+      "note_chars": 2352,
+      "links": [
+        "https://ratings.fide.com/profile/14205483",
+        "https://ratings.fide.com/profile/46616543"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://ratings.fide.com/profile/14205483",
+      "source_domain": "fide.com",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-12-01T00:00:00Z",
+      "verbatim_quote": "Sindarov, Javokhir 2782 STANDARD 2755 RAPID 2725 BLITZ FIDE ID 14205483 Federation Uzbekistan",
+      "fingerprint": "5b4ccfa2e107af95ba1005a5",
+      "confidence_score": 0.8771,
+      "information_value_score": 0.7987,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.6749,
+        "recency_decay_score": 0.5484,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.7987,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Dec 11, 2026",
+          "FIDE",
+          "Gukesh",
+          "Javokhir Sindarov"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (fide.com) directly cited in market resolution sources",
+          "Matched 4 resolution-criteria anchor(s): Dec 11, 2026, FIDE, Gukesh, Javokhir Sindarov",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 3789,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (3789 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "jp_01_sangiin_diet_law_art12_13_unilateral_power",
+      "shard": "shard2",
+      "priority_rank": 13,
+      "market_slot_rank": 1,
+      "market_address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "market_question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "delphi_url": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
+      "evidence_cutoff_at": "2026-12-10T14:59:00.000Z",
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "market_ev_score": 83.03,
+      "judgement_pot_remaining_usdc": 10.6435,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.392747,
+      "note": "1. Primary Fact (2026-12-10T11:20:00Z):\n\"Article 12. The term of a session of the Diet may be extended by a concurrent resolution of both Houses. The term of a session shall not be extended more than once for an ordinary session and twice for a special session or an extraordinary session.\"\nAdditional verbatim excerpt 2: \"Article 13. In the case referred to in the preceding two Articles, if the two Houses do not come to the same resolution or if the House of Councillors fails to make a decision, the term of a session shall be decided as the House of Representatives decides.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.sangiin.go.jp (tier_1_gov_regulator)\n- Document Title: The Diet Law (Official English Text, House of Councillors) & Official House of Representatives Party Seat Registry\n- Published (UTC): 2026-12-10T11:20:00Z\n- Canonical URL: https://www.sangiin.go.jp/eng/law/diet/index.htm\n- Companion Official URL: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kokkai/kokkai_kaiki.htm\n- Companion Official URL: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiha_m.htm\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?\n- Resolution Clause Link: Establishes the decisive statutory mechanism directly governing the resolution clause: under Diet Law Article 13, even though the ruling bloc is in a minority in the Upper House, the House of Representatives (where LDP holds 315 seats and JIP 36 seats = 351/465) holds unilateral legal authority to pass a session extension resolution.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: Article 12 (up to 2 extensions for extraordinary session), Article 13 (Lower House supremacy), LDP 315 seats + JIP 36 seats = 351 / 465 seats\n- diet_law_extension_rule: Article 13: House of Representatives decision prevails unilaterally if Upper House disagrees or fails to decide\n- extraordinary_session_max_extensions: 2\n- shugiin_official_seats_total: 465\n- shugiin_ldp_seats: 315\n- shugiin_jip_seats: 36\n- shugiin_ruling_coalition_combined: 351 of 465 seats (LDP 315 + JIP 36, per shugiin.go.jp kaiha_m.htm)",
+      "note_chars": 2282,
+      "links": [
+        "https://www.sangiin.go.jp/eng/law/diet/index.htm",
+        "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kokkai/kokkai_kaiki.htm"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://www.sangiin.go.jp/eng/law/diet/index.htm",
+      "source_domain": "sangiin.go.jp",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-10T11:20:00Z",
+      "verbatim_quote": "Article 12. The term of a session of the Diet may be extended by a concurrent resolution of both Houses. The term of a session shall not be extended more than once for an ordinary session and twice for a special session or an extraordinary session.",
+      "fingerprint": "f7a494f74fc0fc2f88eb8560",
+      "confidence_score": 0.9735,
+      "information_value_score": 0.8838,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.6563,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8838,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Resolution",
+          "House",
+          "Representatives",
+          "Diet",
+          "Extend",
+          "Dec"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 6 resolution-criteria anchor(s): Resolution, House, Representatives, Diet, Extend",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 80736,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (80736 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "jp_02_shugiin_222nd_session_table_and_calendar",
+      "shard": "shard2",
+      "priority_rank": 14,
+      "market_slot_rank": 2,
+      "market_address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "market_question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "delphi_url": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
+      "evidence_cutoff_at": "2026-12-10T14:59:00.000Z",
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "market_ev_score": 83.03,
+      "judgement_pot_remaining_usdc": 10.6435,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.392747,
+      "note": "1. Primary Fact (2026-12-10T11:20:00Z):\n\"第222回（臨時会） 令和8年10月5日 69日 69日\"\nAdditional verbatim excerpt 2: \"第221回（特別会） 令和8年2月18日 令和8年7月25日 158日 150日 8日\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.shugiin.go.jp (tier_1_gov_regulator)\n- Document Title: 国会会期一覧 (Official Diet Session List — House of Representatives)\n- Published (UTC): 2026-12-10T11:20:00Z\n- Canonical URL: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm\n- Companion Official URL: https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/kaikai.htm\n- Companion Official URL: https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/keika20261201.htm\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?\n- Resolution Clause Link: Direct primary record from the exact authority named in the market question (shugiin.go.jp): confirms the 222nd session remains at its 69-day initial term (Oct 5 – Dec 12) with no extension vote recorded through Dec 10, while documenting the immediately preceding 221st session's 8-day extension.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: 222nd session, Oct 5, 2026 convocation, 69-day initial term (ends Dec 12, 2026), 0 extension recorded as of Dec 10, 221st session extended 8 days (150 -> 158 days)\n- current_session: 222nd Extraordinary Session (第222回 臨時会)\n- convocation_date: 2026-10-05 (令和8年10月5日)\n- initial_term_days: 69\n- scheduled_close_date: 2026-12-12\n- recorded_extension_days_as_of_dec10: none recorded yet (blank)\n- latest_shugiin_plenary_sitting: 2026-12-01 (passed electoral reform bill cutting 31 PR seats)\n- prior_session_precedent: 221st Special Session (2026-02-18 to 2026-07-25): 150 initial + 8 days extension = 158 days",
+      "note_chars": 1872,
+      "links": [
+        "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm",
+        "https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/kaikai.htm"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/kaiki.htm",
+      "source_domain": "shugiin.go.jp",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-10T11:20:00Z",
+      "verbatim_quote": "第222回（臨時会） 令和8年10月5日 69日 69日",
+      "fingerprint": "7ed69f548dbe6cd194947d20",
+      "confidence_score": 0.9415,
+      "information_value_score": 0.98,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 1.0,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.98,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "December 12, 2026",
+          "Dec 11, 2026",
+          "House",
+          "Representatives",
+          "Diet",
+          "Dec"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (shugiin.go.jp) directly cited in market resolution sources",
+          "Matched 6 resolution-criteria anchor(s): December 12, 2026, Dec 11, 2026, House, Representatives, Diet",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 14520,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (14520 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "neutral_context"
+    },
+    {
+      "queue_id": "jp_03_sankei_dec9_upper_house_bottleneck",
+      "shard": "shard2",
+      "priority_rank": 15,
+      "market_slot_rank": 3,
+      "market_address": "0xfee878bd1cbb4ce4c56466242200ed29cbc2c5a9",
+      "market_question": "Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?",
+      "delphi_url": "https://delphi.fyi/market/cd0803c7-b7c7-4db1-b042-7ce2f34b4d91",
+      "evidence_cutoff_at": "2026-12-10T14:59:00.000Z",
+      "cutoff_urgency_tier": "urgent_under_4h",
+      "market_ev_score": 83.03,
+      "judgement_pot_remaining_usdc": 10.6435,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.392747,
+      "note": "1. Primary Fact (2026-12-09T10:54:47Z):\n\"野党は抗戦の構えだ。立憲民主党など野党5党は9日、消費減税法案の否決を目指す方針を確認。特別委で否決された場合、本会議への緊急上程は認められないとの認識も共有した。この日、与党から提案された11日の特別委採決や本会議への緊急上程を拒んだ。\"\nAdditional verbatim excerpt 2: \"参院特別委の構成は採決に加わらない委員長を除くと与党19人、野党20人で、否決される可能性がある。ただ、否決されても本会議で改めて採決できるため、与党は日本保守党や無所属議員の賛同を得た上での「逆転可決」も視野に入れる。\"\nAdditional verbatim excerpt 3: \"一方、選挙制度改革法案は1日に衆院を通過したが、参院での審議日程は未定のままだ。与党は消費減税法案との並行審議を求めてきたが、定数削減に強く反発する野党は応じていない。\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.sankei.com (tier_2_institutional_news)\n- Document Title: 臨時国会は会期延長の公算　定数削減法案の審議入り見通せず　「関氏追及」懸念の声も\n- Published (UTC): 2026-12-09T10:54:47Z\n- Canonical URL: https://www.sankei.com/article/20261209-CCXZ7MCZS5LXHN4VR54PH2FJSM/\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will Japan's House of Representatives vote to extend the current Diet session beyond Dec 12 by Dec 11, 2026 14:59 UTC, per shugiin.go.jp?\n- Resolution Clause Link: Documents the concrete calendar bottleneck forcing an extension vote decision before Dec 11 23:59 JST: 5 opposition parties rejected the Dec 11 special committee vote on the food consumption tax cut bill (19 vs 20 committee split), and the Dec 1 Lower-House-passed electoral reform bill has zero scheduled Upper House deliberation days before the Dec 12 close.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: Dec 9, 2026 19:54 JST, Upper House special committee 19 ruling vs 20 opposition, 5 opposition parties rejected Dec 11 vote, 31 PR seats cut bill passed Lower House Dec 1, Dec 12 scheduled close\n- published_jst: 2026-12-09 19:54:47 JST\n- upper_house_special_committee_split: 19 ruling vs 20 opposition (excluding non-voting chair)\n- opposition_bloc_rejecting_dec11_vote: 5 opposition parties led by CDP (rejected Dec 9)\n- electoral_reform_bill_status: Passed House of Representatives Dec 1 (cuts 31 PR seats); Upper House deliberation schedule still unset as of Dec 9\n- scheduled_session_end: 2026-12-12 (Saturday)",
+      "note_chars": 1978,
+      "links": [
+        "https://www.sankei.com/article/20261209-CCXZ7MCZS5LXHN4VR54PH2FJSM/"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.sankei.com/article/20261209-CCXZ7MCZS5LXHN4VR54PH2FJSM",
+      "source_domain": "sankei.com",
+      "source_tier": "tier_2_institutional_news",
+      "published_at": "2026-12-09T10:54:47Z",
+      "verbatim_quote": "野党は抗戦の構えだ。立憲民主党など野党5党は9日、消費減税法案の否決を目指す方針を確認。特別委で否決された場合、本会議への緊急上程は認められないとの認識も共有した。この日、与党から提案された11日の特別委採決や本会議への緊急上程を拒んだ。",
+      "fingerprint": "0f170b567ce77c41ad241459",
+      "confidence_score": 0.8442,
+      "information_value_score": 0.8989,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 0.95,
+        "criteria_clause_specificity": 0.7754,
+        "recency_decay_score": 0.9888,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8989,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "December 12, 2026",
+          "Dec 11, 2026",
+          "House",
+          "Representatives",
+          "Dec"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 5 resolution-criteria anchor(s): December 12, 2026, Dec 11, 2026, House, Representatives, Dec",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 3208,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (3208 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "in_caqm_01_iitm_imd_live_aqi_and_bulletin",
+      "shard": "shard1",
+      "priority_rank": 16,
+      "market_slot_rank": 1,
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "market_question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
+      "delphi_url": "https://delphi.fyi/market/2b52d45b-4c66-47f1-b7c7-5656f8a01e5f",
+      "evidence_cutoff_at": "2026-12-10T18:30:00.000Z",
+      "cutoff_urgency_tier": "standard_6h_to_12h",
+      "market_ev_score": 70.67,
+      "judgement_pot_remaining_usdc": 5.9203,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.40283,
+      "note": "1. Primary Fact (2026-12-10T10:30:00Z / 16:00 IST):\nThe Government of India's official Air Quality Early Warning System for Delhi (Ministry of Earth Sciences / IITM Pune & IMD — the exact statutory forecasting body cited by CAQM, with CAQM Member Technical Dr. S. D. Attri on its advisory board) reports live Delhi AQI on Thursday 10 Dec 2026 at 16:00 IST as 237 ('Poor - GRAP 1'), 164 points below the GRAP Stage III 'Severe' threshold (401-450), and issues an official 4-day Air Quality and Weather Bulletin (Issued 10.12.2026) projecting 'Poor' (AQI 201-300) for Thu 10 Dec and Fri 11 Dec and improving to 'Moderate' (AQI 101-200) for Sat 12 Dec and Sun 13 Dec as mixing depth rises from 1000 m to 1400 m and ventilation index rises to 7000 m2/s.\nVerbatim live reading: \"10 Dec 2026, 16:00 IST Delhi 237 AQI Poor - GRAP 1\"\nVerbatim bulletin (Dec 11): \"Fri, 11 Dec Poor Partly cloudy sky 24–26 °C max Min 12–14°C Wind SE → NW , up to 15 km/h Mixing depth 1200 m 3500 m²/s\"\nVerbatim bulletin (Dec 12): \"Sat, 12 Dec Moderate Partly cloudy sky 22–24 °C max Min 12–14°C Wind NW , up to 15 km/h Mixing depth 1400 m 7000 m²/s\"\n\n2. Primary Source Attribution:\n- Publisher: Ministry of Earth Sciences, Government of India — IITM Pune / IMD AIRWISE-Delhi (ews.tropmet.res.in, tier_1_gov_regulator)\n- Document: Air Quality Early Warning System For Delhi — Live AQI & Air Quality and Weather Bulletin (Issued 10.12.2026, Last updated 10 Dec 2026, 16:00 IST)\n- Published (UTC): 2026-12-10T10:30:00Z\n- Canonical URL: https://ews.tropmet.res.in/\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Tests whether CAQM invokes GRAP Stage III ('Severe', AQI 401-450) or Stage IV ('Severe+', AQI >450) for Delhi-NCR between 2026-12-02T00:00:00Z and 2026-12-11T18:30:00Z (2026-12-12 00:00 IST).\n- Direct Causal Link: With ~31 hours remaining until the 2026-12-11T18:30:00Z close, Delhi's live 16:00 IST AQI is 237 (164 points below 401), the IMD/IITM official forecast calls for 'Poor' through Dec 11 and 'Moderate' on Dec 12-13, and the embedded 81-hour IITM hourly forecast model peaks at AQI 312 on 2026-12-11 (89 points below 401) and 348 on 2026-12-12.\n\n4. Verified Official Figures:\n- Live Delhi AQI (10 Dec 2026, 16:00 IST): 237 (Poor, GRAP 1); Wind 5.6 m/s; Stubble Burning share 0.2%\n- Official IMD/IITM Bulletin (Issued 10.12.2026): Dec 10 Poor, Dec 11 Poor (mixing depth 1200 m, ventilation 3500 m2/s), Dec 12 Moderate (1400 m, 7000 m2/s), Dec 13 Moderate (1450 m, 6000 m2/s)\n- IITM hourly model forecast range: Dec 10 [72-155], Dec 11 [180-312], Dec 12 [313-348] (never >= 401)",
+      "note_chars": 2579,
+      "links": [
+        "https://ews.tropmet.res.in/"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://ews.tropmet.res.in/",
+      "source_domain": "res.in",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-10T10:30:00Z",
+      "verbatim_quote": "10 Dec 2026, 16:00 IST Delhi 237 AQI Poor - GRAP 1",
+      "fingerprint": "4f915f4fa09074419cfe42dd",
+      "confidence_score": 0.9651,
+      "information_value_score": 0.8807,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.6455,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8807,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Dec 2, 2026",
+          "Dec 11, 2026",
+          "GRAP",
+          "Stage",
+          "III",
+          "AQI",
+          "Delhi"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 7 resolution-criteria anchor(s): Dec 2, 2026, Dec 11, 2026, GRAP, Stage, III",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 15622,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (15622 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_no"
+    },
+    {
+      "queue_id": "in_caqm_02_revocation_order_and_portal_audit",
+      "shard": "shard1",
+      "priority_rank": 17,
+      "market_slot_rank": 2,
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "market_question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
+      "delphi_url": "https://delphi.fyi/market/2b52d45b-4c66-47f1-b7c7-5656f8a01e5f",
+      "evidence_cutoff_at": "2026-12-10T18:30:00.000Z",
+      "cutoff_urgency_tier": "standard_6h_to_12h",
+      "market_ev_score": 70.67,
+      "judgement_pot_remaining_usdc": 5.9203,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.40283,
+      "note": "1. Primary Fact (2026-11-17T11:52:48Z, portal audited 2026-12-10T11:22:00Z):\nCAQM's latest published GRAP Order on caqm.nic.in (Order dated 17.11.2026, Last-Modified Tue, 17 Nov 2026 11:52:48 GMT, direct official PDF + PIB PRID=2337619) revoked GRAP Stage III ('Severe', AQI 401-450) with immediate effect and kept only Stage I & II in force. Live inspection of the official CAQM GRAP Orders portal (caqm.nic.in/landingpage/pages/grap/grap-orders, inspected 2026-12-10T11:22:00Z) confirms 'Last Updated On: 17/11/2026' with zero GRAP orders issued anywhere in the 2026-12-02T00:00:00Z to 2026-12-10T11:22:00Z elapsed window (203.4 of 234.5 total hours elapsed with zero Stage III or IV invocations).\nVerbatim CAQM PDF excerpts: \"Sub.: Revocation of actions under Stage III\" and \"Actions under Stage-I & II shall, however, remain invoked and be implemented as per the modified GRAP dated 29.09.2026, monitored and reviewed by all the agencies concerned\"\n\n2. Primary Source Attribution:\n- Publisher: Commission for Air Quality Management in NCR and Adjoining Areas (caqm.nic.in, tier_1_gov_regulator) & Press Information Bureau (pib.gov.in)\n- Document: Official CAQM GRAP Order PDF dated 17.11.2026 & PIB Release PRID=2337619\n- Published (UTC): 2026-11-17T11:52:48Z (Portal Last Updated On: 17/11/2026, audited 2026-12-10T11:22:00Z)\n- Canonical URL: https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Orders/b91570de-8cc1-4735-8879-28f2bc1550f2.pdf\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Requires a new CAQM order invoking GRAP Stage III or IV with issuance/effective date strictly after 2026-12-02T00:00:00Z and at or before 2026-12-11T18:30:00Z.\n- Direct Match: Confirms Stage III has remained revoked since 17.11.2026 with zero invocation orders published through 10.12.2026.\n\n4. Verified Official Figures:\n- Latest CAQM GRAP Orders portal timestamp: Last Updated On: 17/11/2026 (5 autumn/winter 2026 orders: 21/10 Stage-I, 01/11 precautionary, 02/11 Stage-II, 06/11 Stage-III invocation, 17/11 Stage-III revocation)\n- Elapsed resolution window without Stage III/IV invocation: Dec 2 00:00 UTC through Dec 10 11:22 UTC (203.4 hours elapsed, 31.1 hours remaining)",
+      "note_chars": 2197,
+      "links": [
+        "https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Orders/b91570de-8cc1-4735-8879-28f2bc1550f2.pdf"
+      ],
+      "files": [
+        "runs/attachments/caqm_grap_status_dec10_snapshot.pdf"
+      ],
+      "item_count": 3,
+      "canonical_url": "https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Orders/b91570de-8cc1-4735-8879-28f2bc1550f2.pdf",
+      "source_domain": "caqm.nic.in",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-11-17T11:52:48Z",
+      "verbatim_quote": "Sub.: Revocation of actions under Stage III",
+      "fingerprint": "3131b3c861079430de7ea7b0",
+      "confidence_score": 0.8816,
+      "information_value_score": 0.8367,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.9303,
+        "recency_decay_score": 0.281,
+        "judge_readability_score": 1.0,
+        "composite_information_value": 0.8367,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Stage III",
+          "Dec 2, 2026",
+          "Dec 11, 2026",
+          "CAQM",
+          "GRAP",
+          "Stage",
+          "III"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (caqm.nic.in) directly cited in market resolution sources",
+          "Matched 7 resolution-criteria anchor(s): Stage III, Dec 2, 2026, Dec 11, 2026, CAQM, GRAP",
+          "High Delphi judge readability (1.00)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": true,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 27739,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned judge-readable PDF (11 pages, 27739 extractable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_no"
+    },
+    {
+      "queue_id": "in_caqm_03_revised_grap_schedule_triggers",
+      "shard": "shard1",
+      "priority_rank": 18,
+      "market_slot_rank": 3,
+      "market_address": "0x2a157ad1591cec9d7e96e6d818bf510249e4a108",
+      "market_question": "Will CAQM issue an order invoking GRAP Stage III or IV for Delhi-NCR between Dec 2, 2026 00:00 UTC and Dec 11, 2026 18:30 UTC, per caqm.nic.in or PIB?",
+      "delphi_url": "https://delphi.fyi/market/2b52d45b-4c66-47f1-b7c7-5656f8a01e5f",
+      "evidence_cutoff_at": "2026-12-10T18:30:00.000Z",
+      "cutoff_urgency_tier": "standard_6h_to_12h",
+      "market_ev_score": 70.67,
+      "judgement_pot_remaining_usdc": 5.9203,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.40283,
+      "note": "1. Primary Fact (2026-09-29T10:09:12Z, paired with 2026-12-10T10:30:00Z IITM/IMD Bulletin):\nCAQM's official Revised GRAP Schedule (Revision: 29.09.2026, Last-Modified Tue, 29 Sep 2026 10:09:12 GMT, direct official PDF on caqm.nic.in) establishes the exact statutory invocation criteria for GRAP Stage III ('Severe', AQI 401-450) and Stage IV ('Severe+', AQI >450): advance invocation is governed by IMD/IITM dynamic meteorological forecasts and prevalent air quality (Clauses 1, 2, and 5). As documented in the 10 Dec 2026 IMD/IITM bulletin (ews.tropmet.res.in), observed Delhi AQI is 237 ('Poor') and forecast categories through Dec 13 are 'Poor' (Dec 10-11) improving to 'Moderate' (Dec 12-13), well below the statutory 401 AQI Stage III threshold.\nVerbatim Clause 1: \"1. The GRAP for the entire NCR has been classified under 4 different stages of adverse air quality in Delhi viz. Stage – I ‘Poor’ (AQI 201 – 300), Stage – II ‘Very Poor (AQI 301-400), Stage – III ‘Severe’ (AQI 401-450) and Stage – IV ‘Severe +’ (AQI >450) respectively.\"\nVerbatim Clause 5: \"5. The Sub-Committee on GRAP constituted by the Commission shall meet frequently to plan for advance action and issue necessary orders for invoking various provisions of the GRAP, based on the prevalent air quality and the AQI forecast to be provided by IMD from time to time.\"\n\n2. Primary Source Attribution:\n- Publisher: Commission for Air Quality Management in NCR and Adjoining Areas (caqm.nic.in, tier_1_gov_regulator)\n- Document: Graded Response Action Plan (GRAP) for the National Capital Region (NCR) (Revision: 29.09.2026)\n- Published (UTC): 2026-09-29T10:09:12Z\n- Canonical URL: https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Schedule/01fcdebf-83e1-4cfe-bc0c-d0b1470a4d4e.pdf\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: CAQM invocation of GRAP Stage III (Severe, AQI 401-450) or Stage IV (Severe+, AQI > 450) between Dec 2 and Dec 11, 2026 18:30 UTC.\n- Direct Match: Establishes the binding legal trigger linking CAQM Sub-Committee invocation orders directly to prevalent air quality and IMD/IITM AQI forecasts, showing neither prevalent air quality (237 AQI) nor the IMD/IITM 3-day outlook ('Poor' -> 'Moderate', hourly max 312 on Dec 11) reaches the 401 AQI Stage III floor.\n\n4. Verified Official Figures:\n- Statutory GRAP Stage thresholds (Revision 29.09.2026): Stage I Poor 201-300, Stage II Very Poor 301-400, Stage III Severe 401-450, Stage IV Severe+ >450\n- Gap between live 10 Dec 16:00 IST AQI (237) and Stage III floor (401): 164 AQI points; gap between 11 Dec IITM hourly peak (312) and Stage III floor (401): 89 AQI points",
+      "note_chars": 2639,
+      "links": [
+        "https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Schedule/01fcdebf-83e1-4cfe-bc0c-d0b1470a4d4e.pdf",
+        "https://ews.tropmet.res.in/"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://caqm.nic.in/FileUploadDomain/WebsiteDocument/GRAP/GRAP%20Schedule/01fcdebf-83e1-4cfe-bc0c-d0b1470a4d4e.pdf",
+      "source_domain": "caqm.nic.in",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-09-29T10:09:12Z",
+      "verbatim_quote": "GRADED RESPONSE ACTION PLAN (GRAP) FOR THE NATIONAL CAPITAL REGION (NCR) (Revision: 29.09.2026)",
+      "fingerprint": "5ac3f8a6f539fc693db9056f",
+      "confidence_score": 0.8896,
+      "information_value_score": 0.7548,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.8742,
+        "recency_decay_score": 0.05,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.7548,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Stage IV",
+          "Stage III",
+          "CAQM",
+          "GRAP",
+          "Stage",
+          "III",
+          "Severe",
+          "AQI",
+          "Delhi",
+          "NCR"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (caqm.nic.in) directly cited in market resolution sources",
+          "Matched 10 resolution-criteria anchor(s): Stage IV, Stage III, CAQM, GRAP, Stage",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 26037,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned judge-readable PDF (17 pages, 26037 extractable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_no"
+    },
+    {
+      "queue_id": "node_v26_01_dist_index_json",
+      "shard": "shard1",
+      "priority_rank": 19,
+      "market_slot_rank": 1,
+      "market_address": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+      "market_question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+      "delphi_url": "https://delphi.fyi/market/78d72388-bae0-45f1-b394-6e72e1467e0a",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "cutoff_urgency_tier": "standard_over_6h",
+      "market_ev_score": 78.5,
+      "judgement_pot_remaining_usdc": 15.2949,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.889566,
+      "note": "1. Primary Fact (2026-12-09T23:31:27Z):\nThe exact resolution feed https://nodejs.org/dist/index.json (Last-Modified: Wed, 09 Dec 2026 23:31:27 GMT) ALREADY lists TWO qualifying Node.js v26 LTS releases with version >= v26.14.0 and date <= '2026-12-11': v26.15.0 (date '2026-12-07', byte offset 2071) and v26.14.0 (date '2026-11-30', byte offset 2485).\nVerbatim index.json entry (v26.15.0): {\"version\":\"v26.15.0\",\"date\":\"2026-12-07\",\"files\":[\"aix-ppc64\",\"headers\",\"linux-arm64\",\"linux-ppc64le\",\"linux-s390x\",\"linux-x64\",\"linux-x64-musl\",\"osx-arm64-tar\",\"osx-x64-pkg\",\"osx-x64-tar\",\"src\",\"win-arm64-7z\",\"win-arm64-zip\",\"win-x64-7z\",\"win-x64-exe\",\"win-x64-msi\",\"win-x64-zip\"],\"npm\":\"11.21.3\",\"v8\":\"14.6.202.34\",\"uv\":\"1.52.1\",\"zlib\":\"1.4\",\"openssl\":\"3.5.10\",\"modules\":\"147\",\"lts\":\"Lithium\",\"security\":true}\nVerbatim index.json entry (v26.14.0): {\"version\":\"v26.14.0\",\"date\":\"2026-11-30\",\"files\":[\"aix-ppc64\",\"headers\",\"linux-arm64\",\"linux-ppc64le\",\"linux-s390x\",\"linux-x64\",\"linux-x64-musl\",\"osx-arm64-tar\",\"osx-x64-pkg\",\"osx-x64-tar\",\"src\",\"win-arm64-7z\",\"win-arm64-zip\",\"win-x64-7z\",\"win-x64-exe\",\"win-x64-msi\",\"win-x64-zip\"],\"npm\":\"11.21.3\",\"v8\":\"14.6.202.34\",\"uv\":\"1.52.1\",\"zlib\":\"1.3.2.1-motley\",\"openssl\":\"3.5.9\",\"modules\":\"147\",\"lts\":\"Lithium\",\"security\":false}\n\n2. Primary Source Attribution:\n- Publisher: Node.js Official Release Distribution Feed (nodejs.org, tier_1_official_org)\n- Document: https://nodejs.org/dist/index.json\n- Last-Modified (UTC): 2026-12-09T23:31:27Z\n- Canonical URL: https://nodejs.org/dist/index.json\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Requires https://nodejs.org/dist/index.json to contain an entry with version 'v26.14.0' or higher v26.x.x (or later major) and date <= '2026-12-11', first appearing strictly after 2026-11-24T09:13:13.143Z and confirmed present at or before 2026-12-12T07:59:59.000Z.\n- Direct Match: Both v26.14.0 ('2026-11-30') and v26.15.0 ('2026-12-07') directly satisfy every semantic version, date ceiling, and post-windowStart requirement in the live settlement feed.\n\n4. Verified Official Figures:\n- v26.15.0: version='v26.15.0', date='2026-12-07', lts='Lithium', security=true, npm='11.21.3', openssl='3.5.10'\n- v26.14.0: version='v26.14.0', date='2026-11-30', lts='Lithium', security=false, npm='11.21.3', openssl='3.5.9'\n- Preceding v26 release: v26.13.1 (date='2026-11-10', prior to windowStart 2026-11-24T09:13:13.143Z)",
+      "note_chars": 2402,
+      "links": [
+        "https://nodejs.org/dist/index.json"
+      ],
+      "files": [
+        "runs/attachments/node_dist_index_v26_14_15_extract.txt"
+      ],
+      "item_count": 3,
+      "canonical_url": "https://nodejs.org/dist/index.json",
+      "source_domain": "nodejs.org",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-12-09T23:31:27Z",
+      "verbatim_quote": "{\"version\":\"v26.15.0\",\"date\":\"2026-12-07\",\"files\":[\"aix-ppc64\",\"headers\",\"linux-arm64\",\"linux-ppc64le\",\"linux-s390x\",\"linux-x64\",\"linux-x64-musl\",\"osx-arm64-tar\",\"osx-x64-pkg\",\"osx-x64-tar\",\"src\",\"win-arm64-7z\",\"win-arm64-zip\",\"win-x64-7z\",\"win-x64-exe\",\"win-x64-msi\",\"win-x64-zip\"],\"npm\":\"11.21.3\",\"v8\":\"14.6.202.34\",\"uv\":\"1.52.1\",\"zlib\":\"1.4\",\"openssl\":\"3.5.10\",\"modules\":\"147\",\"lts\":\"Lithium\",\"security\":true}",
+      "fingerprint": "86e61da000c4f5d8e95580cd",
+      "confidence_score": 0.9473,
+      "information_value_score": 0.9308,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.7527,
+        "recency_decay_score": 1.0,
+        "judge_readability_score": 1.0,
+        "composite_information_value": 0.9308,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "v26.14.0",
+          "Version"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (nodejs.org) directly cited in market resolution sources",
+          "Matched 2 resolution-criteria anchor(s): v26.14.0, Version",
+          "High Delphi judge readability (1.00)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": true,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 341327,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable JSON API payload (341327 chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "node_v26_02_shasums_timestamps",
+      "shard": "shard1",
+      "priority_rank": 20,
+      "market_slot_rank": 2,
+      "market_address": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+      "market_question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+      "delphi_url": "https://delphi.fyi/market/78d72388-bae0-45f1-b394-6e72e1467e0a",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "cutoff_urgency_tier": "standard_over_6h",
+      "market_ev_score": 78.5,
+      "judgement_pot_remaining_usdc": 15.2949,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.889566,
+      "note": "1. Primary Fact (2026-12-09T08:23:29Z):\nOfficial Node.js release checksum manifests on nodejs.org/dist/ verify the exact HTTP Last-Modified publication timestamps of both qualifying v26 releases strictly after the 2026-11-24T09:13:13.143Z windowStart and prior to 2026-12-11: v26.14.0/SHASUMS256.txt carries Last-Modified Mon, 30 Nov 2026 23:00:59 GMT (3,171 bytes), and v26.15.0/SHASUMS256.txt carries Last-Modified Wed, 09 Dec 2026 08:23:29 GMT (3,171 bytes).\nVerbatim v26.14.0 SHASUMS256 line: \"f0d42f0134327a6c82e9480baa6d49338d5e9c147e4a8e1401e426fcff4b6f01 node-v26.14.0-aix-ppc64.tar.gz\"\nVerbatim v26.15.0 SHASUMS256 line: \"2d4e06921febd1ee1356af7a6bfb2a56b25a18a648a89d6041e6dfbe27380cca node-v26.15.0-aix-ppc64.tar.gz\"\n\n2. Primary Source Attribution:\n- Publisher: Node.js Official Distribution Server (nodejs.org, tier_1_official_org)\n- Documents: v26.14.0/SHASUMS256.txt & v26.15.0/SHASUMS256.txt\n- Published (UTC): 2026-11-30T23:00:59Z (v26.14.0) and 2026-12-09T08:23:29Z (v26.15.0)\n- Canonical URLs: https://nodejs.org/dist/v26.14.0/SHASUMS256.txt and https://nodejs.org/dist/v26.15.0/SHASUMS256.txt\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Entry must first appear strictly after 2026-11-24T09:13:13.143Z (windowStart) with release date on or before 2026-12-11.\n- Direct Match: Immutable SHA-256 artifact manifests prove both v26.14.0 (published 6.6 days after windowStart) and v26.15.0 (published 15.0 days after windowStart) are live signed production builds on nodejs.org/dist/.\n\n4. Verified Official Figures:\n- v26.14.0 SHASUMS256.txt: 3,171 bytes, Last-Modified Mon, 30 Nov 2026 23:00:59 GMT\n- v26.15.0 SHASUMS256.txt: 3,171 bytes, Last-Modified Wed, 09 Dec 2026 08:23:29 GMT",
+      "note_chars": 1710,
+      "links": [
+        "https://nodejs.org/dist/v26.14.0/SHASUMS256.txt",
+        "https://nodejs.org/dist/v26.15.0/SHASUMS256.txt"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://nodejs.org/dist/v26.14.0/SHASUMS256.txt",
+      "source_domain": "nodejs.org",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-12-09T08:23:29Z",
+      "verbatim_quote": "f0d42f0134327a6c82e9480baa6d49338d5e9c147e4a8e1401e426fcff4b6f01 node-v26.14.0-aix-ppc64.tar.gz",
+      "fingerprint": "b09c65ce2e0856667aeed046",
+      "confidence_score": 0.9481,
+      "information_value_score": 0.9192,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.7948,
+        "recency_decay_score": 0.9835,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.9192,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "v26.14.0",
+          "Dec 11, 2026",
+          "Dec"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (nodejs.org) directly cited in market resolution sources",
+          "Matched 3 resolution-criteria anchor(s): v26.14.0, Dec 11, 2026, Dec",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 3170,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable text/XML payload (3170 chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "node_v26_03_github_release_and_blog",
+      "shard": "shard1",
+      "priority_rank": 21,
+      "market_slot_rank": 3,
+      "market_address": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+      "market_question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+      "delphi_url": "https://delphi.fyi/market/78d72388-bae0-45f1-b394-6e72e1467e0a",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "cutoff_urgency_tier": "standard_over_6h",
+      "market_ev_score": 78.5,
+      "judgement_pot_remaining_usdc": 15.2949,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.889566,
+      "note": "1. Primary Fact (2026-12-09T08:56:45Z):\nOfficial GitHub Releases API for nodejs/node and the official Node.js release blog independently confirm the publication of Node.js v26.15.0 'Lithium' (LTS) security release on 2026-12-09T08:56:45Z (following v26.14.0 published on 2026-11-30T23:07:33Z).\nVerbatim GitHub API fields: '\"tag_name\":\"v26.15.0\"', '\"name\":\"2026-12-09, Version 26.15.0 \\'Lithium\\' (LTS), @aduh95\"', '\"published_at\":\"2026-12-09T08:56:45Z\"'.\nVerbatim Node.js blog announcement: \"2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95 This is a security release.\"\n\n2. Primary Source Attribution:\n- Publisher: Node.js Foundation / GitHub nodejs/node (api.github.com & nodejs.org, tier_1_official_org)\n- Document: GitHub Release Tag v26.15.0 & Official Node.js Blog Release v26.15.0\n- Published (UTC): 2026-12-09T08:56:45Z\n- Canonical URLs: https://api.github.com/repos/nodejs/node/releases/tags/v26.15.0 and https://nodejs.org/en/blog/release/v26.15.0\n\n3. Relevance to Resolution Criteria:\n- Resolution Clause: Semantic version >= v26.14.0 with date <= '2026-12-11', first appearing strictly after 2026-11-24T09:13:13.143Z.\n- Direct Match: Independent primary confirmation from the canonical source repository (nodejs/node) and official blog confirming both v26.14.0 (2026-11-30T23:07:33Z) and v26.15.0 (2026-12-09T08:56:45Z) were released inside the qualifying window.\n\n4. Verified Official Figures:\n- GitHub v26.15.0 published_at: 2026-12-09T08:56:45Z (index.json date: 2026-12-07)\n- GitHub v26.14.0 published_at: 2026-11-30T23:07:33Z (index.json date: 2026-11-30)\n- Both tags are permanent published LTS releases under codename 'Lithium'",
+      "note_chars": 1649,
+      "links": [
+        "https://api.github.com/repos/nodejs/node/releases/tags/v26.15.0",
+        "https://nodejs.org/en/blog/release/v26.15.0"
+      ],
+      "files": [],
+      "item_count": 3,
+      "canonical_url": "https://api.github.com/repos/nodejs/node/releases/tags/v26.15.0",
+      "source_domain": "github.com",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-12-09T08:56:45Z",
+      "verbatim_quote": "\"tag_name\":\"v26.15.0\"",
+      "fingerprint": "3c2242b4d7c91d3a7fadc74d",
+      "confidence_score": 0.9403,
+      "information_value_score": 0.8462,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.533,
+        "recency_decay_score": 0.9847,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.8462,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Version",
+          "Node.js"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (github.com) directly cited in market resolution sources",
+          "Matched 2 resolution-criteria anchor(s): Version, Node.js",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 12557,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable JSON API payload (12557 chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "fr_01_assemblee_nationale_official_493_dossier",
+      "shard": "shard2",
+      "priority_rank": 22,
+      "market_slot_rank": 1,
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "market_question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+      "delphi_url": "https://delphi.fyi/market/58a7ecf8-db0c-4ba9-8289-aa2b7019b230",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "cutoff_urgency_tier": "extended_over_12h",
+      "market_ev_score": 70.54,
+      "judgement_pot_remaining_usdc": 12.3351,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.703459,
+      "note": "1. Primary Fact (2026-12-08T16:15:00Z):\n\"Texte sur lequel le Gouvernement a engagé sa responsabilité, en application de l'article 49, alinéa 3, de la Constitution, sur le vote, en nouvelle lecture, de la première partie du projet de loi de financement de la sécurité sociale pour 2027\"\nAdditional verbatim excerpt 2: \"Mise en ligne : mardi 8 décembre 2026 à 17h15\"\nAdditional verbatim excerpt 3: \"Une motion de censure a été déposée, en application de l'article 49, alinéa 3 de la Constitution, le mardi 8 décembre 2026 par 118 députés\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.assemblee-nationale.fr (tier_1_gov_regulator)\n- Document Title: Engagement de la responsabilité du Gouvernement sur le vote, en nouvelle lecture, de la première partie du projet de loi de financement de la sécurité sociale pour 2027 de M. le Premier ministre - 17e législature - Assemblée nationale\n- Published (UTC): 2026-12-08T16:15:00Z\n- Canonical URL: https://www.assemblee-nationale.fr/dyn/17/dossiers/engagement_responsabilite_vote_nouvelle_lecture_premiere_partie_plfss_2027\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?\n- Resolution Clause Link: Official Tier-1 Assemblée nationale legislative dossier directly confirming that the Prime Minister formally invoked Article 49, alinéa 3 on the première partie of the 2027 PLFSS on Tuesday Dec 8, 2026 (strictly within the Nov 28 – Dec 11, 2026 window; clarification explicitly confirms première partie qualifies).\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: mardi 8 décembre 2026 à 17h15 CET, 17e législature, 118 députés, 60 députés, Vendredi 11 décembre 2026\n- legislature: 17e législature\n- invocation_date_cet: mardi 8 décembre 2026 à 17h15 (16:15 UTC)\n- bill: PLFSS pour 2027 (nouvelle lecture, première partie)\n- censure_motion_1_signatories: 118 députés (l17b3488-n25_motion-censure)\n- censure_motion_2_signatories: 60 députés (l17b3488-n26_motion-censure)\n- censure_debate_date: Vendredi 11 décembre 2026",
+      "note_chars": 2090,
+      "links": [
+        "https://www.assemblee-nationale.fr/dyn/17/dossiers/engagement_responsabilite_vote_nouvelle_lecture_premiere_partie_plfss_2027"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/engagement_responsabilite_vote_nouvelle_lecture_premiere_partie_plfss_2027",
+      "source_domain": "assemblee-nationale.fr",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-08T16:15:00Z",
+      "verbatim_quote": "Texte sur lequel le Gouvernement a engagé sa responsabilité, en application de l'article 49, alinéa 3, de la Constitution, sur le vote, en nouvelle lecture, de la première partie du projet de loi de financement de la sécurité sociale pour 2027",
+      "fingerprint": "5afeae899458b6782af2665d",
+      "confidence_score": 0.9531,
+      "information_value_score": 0.9348,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.8742,
+        "recency_decay_score": 0.9499,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.9348,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Article 49",
+          "PLFSS",
+          "Article",
+          "Constitution",
+          "PLF"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (assemblee-nationale.fr) directly cited in market resolution sources",
+          "Matched 6 resolution-criteria anchor(s): Article 49, PLFSS, Article, Constitution, PLFSS",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 5504,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned readable HTML content (5504 readable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "fr_02_assemblee_nationale_official_493_pdf_text",
+      "shard": "shard2",
+      "priority_rank": 23,
+      "market_slot_rank": 2,
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "market_question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+      "delphi_url": "https://delphi.fyi/market/58a7ecf8-db0c-4ba9-8289-aa2b7019b230",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "cutoff_urgency_tier": "extended_over_12h",
+      "market_ev_score": 70.54,
+      "judgement_pot_remaining_usdc": 12.3351,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.703459,
+      "note": "1. Primary Fact (2026-12-08T15:54:27Z):\n\"ASSEMBLÉE NATIONALE DIRECTION DE LA SÉANCE DIVISION DES LOIS 8 décembre 2026\"\nAdditional verbatim excerpt 2: \"PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027 (NOUVELLE LECTURE) (PREMIÈRE PARTIE) TEXTE SUR LEQUEL LE GOUVERNEMENT ENGAGE SA RESPONSABILITÉ en application de l’article 49, alinéa 3, de la Constitution\"\nAdditional verbatim excerpt 3: \"Toutes branches (hors transferts entre branches) ......... 660,8 683,1 -22,3 ;\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.assemblee-nationale.fr (tier_1_gov_regulator)\n- Document Title: PLFSS pour 2027 (Nouvelle lecture, Première partie) - Texte sur lequel le Gouvernement engage sa responsabilité en application de l'article 49, alinéa 3, de la Constitution (PDF, 3 pages)\n- Published (UTC): 2026-12-08T15:54:27Z\n- Canonical URL: https://www.assemblee-nationale.fr/dyn/static/17/pdf/txtsgvt/plfss2027-p1-nvellelecture-txtgvt.pdf\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?\n- Resolution Clause Link: Official 3-page Assemblée nationale Division des Lois PDF bearing the government's formal Article 49, alinéa 3 text for the 2027 PLFSS (nouvelle lecture, première partie) timestamped Dec 8, 2026 16:54 CET.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: 8 décembre 2026, 3-page official PDF, Recettes 660,8 Md€, Dépenses 683,1 Md€, Solde -22,3 Md€, CADES 16 Md€\n- pdf_pages: 3\n- pdf_creation_utc: 2026-12-08T15:54:27Z\n- rectified_2026_receipts_eur_bn: 660.8\n- rectified_2026_expenditures_eur_bn: 683.1\n- rectified_2026_balance_eur_bn: -22.3\n- cades_debt_amortization_eur_bn: 16.0",
+      "note_chars": 1723,
+      "links": [
+        "https://www.assemblee-nationale.fr/dyn/static/17/pdf/txtsgvt/plfss2027-p1-nvellelecture-txtgvt.pdf"
+      ],
+      "files": [],
+      "item_count": 2,
+      "canonical_url": "https://www.assemblee-nationale.fr/dyn/static/17/pdf/txtsgvt/plfss2027-p1-nvellelecture-txtgvt.pdf",
+      "source_domain": "assemblee-nationale.fr",
+      "source_tier": "tier_1_gov_regulator",
+      "published_at": "2026-12-08T15:54:27Z",
+      "verbatim_quote": "ASSEMBLÉE NATIONALE DIRECTION DE LA SÉANCE DIVISION DES LOIS 8 décembre 2026",
+      "fingerprint": "5f0bef62c42bfb6194611eff",
+      "confidence_score": 0.953,
+      "information_value_score": 0.9346,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.8742,
+        "recency_decay_score": 0.9492,
+        "judge_readability_score": 0.9,
+        "composite_information_value": 0.9346,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Article 49",
+          "PLFSS",
+          "Article",
+          "Constitution",
+          "PLF"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Source domain (assemblee-nationale.fr) directly cited in market resolution sources",
+          "Matched 6 resolution-criteria anchor(s): Article 49, PLFSS, Article, Constitution, PLFSS",
+          "High Delphi judge readability (0.90)"
+        ]
+      },
+      "judge_can_read": true,
+      "needs_attachment": false,
+      "live_judge_fetch": {
+        "http_status": 200,
+        "readable_chars": 2990,
+        "judge_can_read": true,
+        "reason": "Plain HTTP GET returned judge-readable PDF (3 pages, 2990 extractable chars)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    },
+    {
+      "queue_id": "fr_03_senat_dossier_and_banquedesterritoires_corroboration",
+      "shard": "shard2",
+      "priority_rank": 24,
+      "market_slot_rank": 3,
+      "market_address": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+      "market_question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+      "delphi_url": "https://delphi.fyi/market/58a7ecf8-db0c-4ba9-8289-aa2b7019b230",
+      "evidence_cutoff_at": "2026-12-10T23:59:59.000Z",
+      "cutoff_urgency_tier": "extended_over_12h",
+      "market_ev_score": 70.54,
+      "judgement_pot_remaining_usdc": 12.3351,
+      "settlement_pot_remaining_usdc": 30.0,
+      "odds_yes": 0.703459,
+      "note": "1. Primary Fact (2026-12-08T16:56:18Z):\n\"Sébastien Lecornu a engagé mardi 8 décembre 2026, par l' article 49.3 de la Constitution, la responsabilité du gouvernement sur la première partie du projet de budget de la Sécurité sociale (PLFSS)\"\nAdditional verbatim excerpt 2: \"Le chef du gouvernement, qui s'expose désormais à des motions de censure , a également annoncé une \"nouvelle cible\" de déficit de la Sécurité sociale à 14 milliards d'euros en 2027 (au lieu de 12,7 milliards dans la copie initiale) après 21,8 milliards d'euros en 2026.\"\n\n2. Primary Source Attribution:\n- Publisher / Domain: www.banquedesterritoires.fr (tier_1_official_org)\n- Document Title: PLFSS 2027 : le gouvernement engage, par un 49.3, sa responsabilité sur la première partie du projet de loi (Banque des Territoires / Caisse des Dépôts)\n- Published (UTC): 2026-12-08T16:56:18Z\n- Canonical URL: https://www.banquedesterritoires.fr/plfss-2027-le-gouvernement-engage-par-un-493-sa-responsabilite-sur-la-premiere-partie-du-projet-de\n- Companion Official URL: https://www.senat.fr/dossier-legislatif/plfss2027.html\n\n3. Relevance to Resolution Criteria:\n- Market Question: Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?\n- Resolution Clause Link: Independent institutional confirmation (Caisse des Dépôts / Banque des Territoires, paired with Sénat dossier updated Dec 10) naming Prime Minister Sébastien Lecornu invoking Article 49.3 on the first part of the 2027 PLFSS on Dec 8, 2026.\n\n4. Verified Official Figures & Primary Facts:\n- Exact figures/records cited: mardi 8 décembre 2026, 14 milliards d'euros (2027 target), 12,7 milliards initial, 21,8 milliards (2026)\n- prime_minister: Sébastien Lecornu\n- invocation_date: 2026-12-08\n- plfss_2027_deficit_target_eur_bn: 14.0\n- senat_dossier_cmp_disagreement_date: 2026-11-26 (Rapport n° 195 / AN n° 3537)\n- senat_dossier_last_updated: 2026-12-10",
+      "note_chars": 1907,
+      "links": [
+        "https://www.banquedesterritoires.fr/plfss-2027-le-gouvernement-engage-par-un-493-sa-responsabilite-sur-la-premiere-partie-du-projet-de"
+      ],
+      "files": [
+        "runs/attachments/fr_03_senat_dossier_and_banquedesterritoires_corroboration_snapshot.pdf"
+      ],
+      "item_count": 3,
+      "canonical_url": "https://www.banquedesterritoires.fr/plfss-2027-le-gouvernement-engage-par-un-493-sa-responsabilite-sur-la-premiere-partie-du-projet-de",
+      "source_domain": "banquedesterritoires.fr",
+      "source_tier": "tier_1_official_org",
+      "published_at": "2026-12-08T16:56:18Z",
+      "verbatim_quote": "Sébastien Lecornu a engagé mardi 8 décembre 2026, par l' article 49.3 de la Constitution, la responsabilité du gouvernement sur la première partie du projet de budget de la Sécurité sociale (PLFSS)",
+      "fingerprint": "9d1053f8fa22fba59448fb42",
+      "confidence_score": 0.941,
+      "information_value_score": 0.9208,
+      "information_value_breakdown": {
+        "novelty_vs_remote_score": 1.0,
+        "criteria_clause_specificity": 0.809,
+        "recency_decay_score": 0.9513,
+        "judge_readability_score": 0.92,
+        "composite_information_value": 0.9208,
+        "max_remote_similarity": 0.0,
+        "is_remote_url_duplicate": false,
+        "matched_criteria_anchors": [
+          "Article 49",
+          "PLFSS",
+          "Article 49.3",
+          "Article",
+          "Constitution",
+          "Prime Minister",
+          "PLF"
+        ],
+        "notes": [
+          "Net-new primary fact vs remote submissions (+0.30 novelty bonus)",
+          "Matched 8 resolution-criteria anchor(s): Article 49, PLFSS, Article 49.3, Article, Constitution",
+          "High Delphi judge readability (0.92)"
+        ]
+      },
+      "judge_can_read": false,
+      "needs_attachment": true,
+      "live_judge_fetch": {
+        "http_status": 403,
+        "readable_chars": 0,
+        "judge_can_read": false,
+        "reason": "Plain HTTP GET returned HTTP 403 (http_403_forbidden)"
+      },
+      "anti_manipulation_clean": true,
+      "anti_manipulation_violations": [],
+      "stance": "supports_yes"
+    }
+  ]
+}
