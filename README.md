@@ -104,7 +104,7 @@ Built by **Aslan Gomma** — [Engineering Portfolio](https://rozetkaaaa.github.i
 
 - **[ScreenQR](https://github.com/rozetkaaaa/ScreenQR)** ([Live Offline PWA](https://rozetkaaaa.github.io/ScreenQR/)) — Cross-OS on-screen QR scanner (Windows, macOS, Linux, Android, iOS, Offline PWA) with `<50 ms` decoding, Quiet Glass design system, and SHA-256 OTA updates.
 - **[AevumPayFlow](https://github.com/rozetkaaaa/aevum-payflow)** ([Live Checkout dApp](https://rozetkaaaa.github.io/aevum-payflow/)) — Non-custodial `tUSD8` instant invoice checkout and multi-milestone escrow protocol (Shanghai EVM, EIP-3009 gasless checkout, EIP-2612 permit, 120-run stateful fuzzing).
-- **[Solizardking/Crust PR #639](https://github.com/Solizardking/Crust/pull/639)** — Accepted scoped research & implementation PR (`MPL-02: inert agent directory fixtures and cross-implementation replay`).
+- **[Solizardking/Crust PR #639](https://github.com/Solizardking/Crust/pull/639)** — Open-source contribution (in review): `MPL-02: inert agent directory fixtures and cross-implementation replay`.
 
 ## License
 Released under the [MIT License](LICENSE).
