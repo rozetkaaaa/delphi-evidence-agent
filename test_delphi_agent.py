@@ -901,7 +901,7 @@ def test_cli_scan_live_markets_dry_run_and_out_file(tmp_path: Path, capsys: pyte
 
 
 def test_feedback_bounty_payload_json_within_delphi_limits() -> None:
-    payload_path = Path(__file__).resolve().parent / "feedback_bounty_payload.json"
+    payload_path = Path(__file__).resolve().parent / "docs" / "hackathon" / "feedback_bounty_payload.json"
     assert payload_path.exists()
     data = json.loads(payload_path.read_text(encoding="utf-8"))
 
